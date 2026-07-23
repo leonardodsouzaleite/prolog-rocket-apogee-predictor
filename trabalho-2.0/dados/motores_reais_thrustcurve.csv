@@ -1,0 +1,973 @@
+motor_id,fabricante,designacao,nome_comum,tipo_propelente,classe_impulso,diametro_mm,comprimento_mm,massa_propelente_g,massa_total_motor_g,massa_estrutura_motor_g,tempo_queima_s,empuxo_medio_N,empuxo_max_N,impulso_total_Ns,orgao_certificador,disponibilidade,fonte
+5f4294d20002310000000001,Quest Aerospace,MICRO_MAXX_II,1/8A0.3,SU,A,6,26,0.5,1,0.5,0.772,0.284,2.108,0.218,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Quest/MICRO_MAXX_II/
+5f4294d20002310000000002,Quest Aerospace,MICRO_MAXX,1/8A0.3,SU,A,6,26,0.4,1.07,0.67,0.827,0.163,1.898,0.135,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Quest/MICRO_MAXX/
+5f4294d20002310000000004,Estes Industries,1/4A3,1/4A3,SU,A,13,45,0.83,6.1,5.27,0.25,2.36,4.95,0.59,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Estes/1%2F4A3/
+5f4294d20002310000000006,Estes Industries,1/2A3,1/2A3,SU,A,13,45,2,6.6,4.6,0.36,3.03,7.62,1.09,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Estes/1%2F2A3/
+5f4294d20002310000000009,Estes Industries,A3,A3,SU,A,13,45,3.3,8.5,5.2,1.01,2.2,5.83,2.22,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Estes/A3/
+5f4294d2000231000000000a,Quest Aerospace,A6,A6,SU,A,18,70,3.5,12,8.5,0.55,4.16,10.07,2.3,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Quest/A6/
+5f4294d2000231000000000b,Estes Industries,A8,A8,SU,A,18,70,3.3,16.3,13.0,0.73,3.18,9.73,2.5,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Estes/A8/
+5f4294d2000231000000000c,Estes Industries,A10,A10,SU,A,13,45,3.6,7,3.4,1.06,1.78,9.74,1.88,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Estes/A10/
+5f4294d2000231000000000e,Estes Industries,B4,B4,SU,B,18,70,6,18.9,12.9,1.03,4.17,12.75,5,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Estes/B4/
+5f4294d2000231000000000f,Quest Aerospace,B6,B6,SU,B,18,70,6.5,18.4,11.9,0.75,6.17,14.38,4.63,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Quest/B6/
+5f4294d20002310000000010,Estes Industries,B6,B6,SU,B,18,70,5.6,19.1,13.5,0.86,5.03,12.14,4.33,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Estes/B6/
+5f4294d20002310000000014,Estes Industries,C5,C5,SU,C,18,70,11.3,24.8,13.5,1.99,3.91,20.41,7.79,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Estes/C5/
+5f4294d20002310000000015,Estes Industries,C6,C6,SU,C,18,70,10.8,24.1,13.3,1.86,4.74,14.09,8.82,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Estes/C6/
+5f4294d20002310000000016,Quest Aerospace,C6,C6,SU,C,18,70,12,21,9,2.54,3.45,15.46,8.76,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Quest/C6/
+5f4294d2000231000000001a,Estes Industries,C11,C11,SU,C,24,70,12,35.23,23.23,0.81,10.86,21.73,8.8,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Estes/C11/
+5f4294d2000231000000001c,AeroTech,D7-RCT,D7,reload,D,24,70,10.5,42.2,31.7,2.87,6.46,10.99,18.53,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/D7-RCT/
+5f4294d2000231000000001d,AeroTech,D9W,D9,reload,D,24,70,10.1,47.4,37.3,1.88,9.98,20,18.76,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/D9W/
+5f4294d2000231000000001f,Estes Industries,D11,D11,SU,D,24,70,24.5,44.8,20.3,1.86,9.4,26.01,17.49,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Estes/D11/
+5f4294d20002310000000020,Estes Industries,D12,D12,SU,D,24,70,21.1,44,22.9,1.65,10.21,29.73,16.84,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Estes/D12/
+5f4294d20002310000000021,AeroTech,D13W,D13,reload,D,18,70,9.8,31.9,22.1,1.52,12.67,23.61,19.26,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/D13W/
+5f4294d20002310000000022,AeroTech,D15T,D15,reload,D,24,70,8.9,46.9,38.0,1.15,16.49,31.36,18.96,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/D15T/
+5f4294d20002310000000023,AeroTech,D21T,D21,SU,D,18,70,9.6,25,15.4,0.94,20.84,32.12,19.59,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/D21T/
+5f4294d20002310000000024,AeroTech,D24T,D24,reload,D,18,70,8.7,32,23.3,1.22,14.77,25.52,18.02,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/D24T/
+5f4294d20002310000000026,AeroTech,E6-RCT,E6,reload,E,24,70,21.5,50,28.5,7.12,5.27,11.9,37.5,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/E6-RCT/
+5f4294d20002310000000027,AeroTech,E7-RCT,E7,reload,E,24,70,17.1,48.4,31.3,5.43,5.41,11.58,29.35,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/E7-RCT/
+5f4294d20002310000000028,Estes Industries,E9,E9,SU,E,24,95,35.8,58,22.2,3.09,9.02,19.47,27.87,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Estes/E9/
+5f4294d2000231000000002c,AeroTech,E12-RCJ,E12,reload,E,24,70,30.3,59.4,29.1,3.05,11.22,18.33,34.22,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/E12-RCJ/
+5f4294d2000231000000002d,AeroTech,E15W,E15,SU,E,24,65,16.2,49,32.8,1.6,21.8,34.9,35,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AeroTech/E15W/
+5f4294d2000231000000002e,Rocketvision Flight-Star,E15,E15,SU,E,24,70,17.8,50.1,32.3,2.64,15.06,28.84,39.76,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/RV/E15/
+5f4294d20002310000000030,AeroTech,E16W,E16,reload,E,29,124,19,109,90,2,18.84,37.2,37.67,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/E16W/
+5f4294d20002310000000031,AeroTech,E18W,E18,reload,E,24,70,20.7,59,38.3,2.14,17.07,30.08,36.54,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/E18W/
+5f4294d20002310000000032,AeroTech,E23T,E23,reload,E,29,124,17.4,104,86.6,1.57,22.5,38.22,35.32,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/E23T/
+5f4294d20002310000000033,AeroTech,E28T,E28,reload,E,24,70,18.4,55.3,36.9,1.22,32.53,50.52,39.69,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/E28T/
+5f4294d20002310000000034,AeroTech,E30T,E30,SU,E,24,70,17.8,47,29.2,1.02,32.38,49.3,33.56,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/E30T/
+5f4294d20002310000000036,AeroTech,F12J,F12,reload,F,24,70,30.3,68.6,38.3,2.93,14.74,23.54,43.2,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F12J/
+5f4294d20002310000000037,AeroTech,F13-RCT,F13,reload,F,32,107,32.3,110.5,78.2,5.1,12.17,19.98,62.07,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F13-RCT/
+5f4294d20002310000000038,AeroTech,F16-RCJ,F16,reload,F,32,107,62.5,140.4,77.9,5.69,13.27,26.35,75.48,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F16-RCJ/
+5f4294d20002310000000039,AeroTech,F20W/L,F20,SU,F,29,83,30,80.2,50.2,2.49,20.8,40.33,51.75,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F20W%2FL/
+5f4294d2000231000000003a,AeroTech,F21W,F21,SU,F,24,95,30,64,34,2.5,21,42,55,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/AeroTech/F21W/
+5f4294d2000231000000003b,AeroTech,F22J,F22,reload,F,29,124,46.3,135.6,89.3,3.31,19.64,31.15,65,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F22J/
+5f4294d2000231000000003c,AeroTech,F23FJ/L,F23,SU,F,29,73,32,79,47,2.22,23.81,48.7,52.85,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AeroTech/F23FJ%2FL/
+5f4294d2000231000000003d,AeroTech,F23-RCW-SK,F23,reload,F,32,107,37.8,128.7,90.9,3.47,23,36,70,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F23-RCW-SK/
+5f4294d2000231000000003e,Ellis Mountain,F23,F23,SU,F,24,140,31.2,76.5,45.3,3.58,23,39.2,67.9,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Ellis/F23/
+5f4294d2000231000000003f,AeroTech,F24W,F24,reload,F,24,70,19,62.9,43.9,2.13,22.21,40.95,47.31,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F24W/
+5f4294d20002310000000040,AeroTech,F25W,F25,SU,F,29,98,35.6,90,54.4,3.05,25.55,46.79,77.92,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F25W/
+5f4294d20002310000000041,AeroTech,F26FJ,F26,SU,F,29,98,43.1,101,57.9,2.39,26,39.2,62.2,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F26FJ/
+5f4294d20002310000000043,Rocketvision Flight-Star,F32,F32,SU,F,24,124,37.7,69.5,31.8,2.72,29.12,55.64,79.2,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/RV/F32/
+5f4294d20002310000000044,Roadrunner Rocketry,F35,F35,SU,F,29,112,40.1,111,70.9,2.3,35,50,78,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Roadrunner/F35/
+5f4294d20002310000000045,AeroTech,F37W,F37,reload,F,29,99,28.2,109.3,81.1,1.6,31.67,46.47,50.67,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F37W/
+5f4294d20002310000000046,AeroTech,F39T,F39,reload,F,24,70,22.7,60.6,37.9,1.33,37.34,59.47,49.66,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F39T/
+5f4294d20002310000000047,AeroTech,F40W,F40,reload,F,29,124,40,126.2,86.2,2.06,37.91,68.07,78.09,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F40W/
+5f4294d20002310000000048,AeroTech,F42T/L,F42,SU,F,29,83,27,75.9,48.9,1.26,42,66,52.9,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F42T%2FL/
+5f4294d20002310000000049,AeroTech,F50T,F50,SU,F,29,98,37.9,84.9,47.0,1.43,53.73,79.59,76.83,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F50T/
+5f4294d2000231000000004b,AeroTech,F52T,F52,reload,F,29,124,36.6,121.6,85.0,1.42,51.37,78.95,72.95,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F52T/
+5f4294d2000231000000004c,Roadrunner Rocketry,F60,F60,SU,F,29,112,38.1,109,70.9,1.3,60,90,77,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Roadrunner/F60/
+5f4294d2000231000000004d,AeroTech,F62T,F62,reload,F,29,89,30.5,109,78.5,1.13,62,56.5,51,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/F62T/
+5f4294d20002310000000050,AeroTech,G12-RCT,G12,reload,G,32,107,51.1,131,79.9,8.55,10.2,20.64,87.22,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/G12-RCT/
+5f4294d20002310000000052,AeroTech,G25W,G25,reload,G,29,124,62.5,121,58.5,5.3,22.17,41.18,117.5,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/G25W/
+5f4294d20002310000000057,AeroTech,G38FJ,G38,SU,G,29,124,55,126,71,2.18,40.22,78.19,87.68,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/G38FJ/
+5f4294d20002310000000059,AeroTech,G40W,G40,SU,G,29,124,53.8,123,69.2,2.38,40.88,84.51,97.14,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/G40W/
+5f4294d2000231000000005a,AeroTech,G54W,G54,reload,G,29,124,46,136.5,90.5,1.51,53.68,81.64,81.05,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/G54W/
+5f4294d2000231000000005d,Cesaroni Technology,134G60-14A,G60,reload,G,38,127,68.3,206,137.7,2.23,60.3,87.8,134.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/134G60-14A/
+5f4294d2000231000000005e,AeroTech,G61W,G61,reload,G,38,106,62.3,194,131.7,2.04,61,63.2,110.5,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/G61W/
+5f4294d2000231000000005f,Sky Ripper Systems,G63,G63,hybrid,G,29,305,5,210,205,1.3,63,157.6,85,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/SkyR/G63/
+5f4294d20002310000000060,AeroTech,G64W,G64,reload,G,29,124,62.5,151,88.5,2.09,56.84,98.31,118.8,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/G64W/
+5f4294d20002310000000061,AeroTech,G67R,G67,reload,G,38,106,60,201,141,1.642,67,,110,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/G67R/
+5f4294d20002310000000062,Sky Ripper Systems,G69,G69,hybrid,G,29,406,5,236,231,1.8,69,137.9,128,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/SkyR/G69/
+5f4294d20002310000000063,Cesaroni Technology,117G69-14A,G69,reload,G,38,127,61.5,197,135.5,1.75,69.2,103.9,121.1,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/117G69-14A/
+5f4294d20002310000000064,AeroTech,G75J,G75,reload,G,29,194,104.3,233,128.7,2.43,75,70.3,135.6,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/G75J/
+5f4294d20002310000000065,AeroTech,G77R,G77,reload,G,29,150,58,165,107,1.364,77,,105,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/G77R/
+5f4294d20002310000000066,Cesaroni Technology,129G79-13A,G79,reload,G,38,125,82.7,226,143.3,1.63,79.9,95.85,129,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/129G79-13A/
+5f4294d20002310000000067,AeroTech,G79W,G79,reload,G,29,150,62,157,95,1.42,79,100.7,108.6,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/G79W/
+5f4294d20002310000000068,AeroTech,G80T,G80,SU,G,29,124,62.5,127.9,65.4,1.7,77.6,108.5,136.6,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/G80T/
+5f4294d2000231000000006a,Roadrunner Rocketry,G80,G80,SU,G,29,140,54.7,135,80.3,1.4,80,114,108,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Roadrunner/G80/
+5f4294d2000231000000006b,Contrail Rockets,G100-PVC,G100,hybrid,G,38,406,93,511,418,1.43,101,230,146,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/G100-PVC/
+5f4294d2000231000000006d,AeroTech,G104T,G104,reload,G,29,125,43.9,136,92.1,1,104,113.8,81.5,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/G104T/
+5f4294d2000231000000006e,Contrail Rockets,G123-HP,G123,hybrid,G,38,406,83,511,428,1.15,123,413,142,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/G123-HP/
+5f4294d20002310000000070,Contrail Rockets,G130-PVC,G130,hybrid,G,38,406,93,516,423,0.86,130,706,100,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/G130-PVC/
+5f4294d20002310000000071,Contrail Rockets,G234-HP,G234,hybrid,G,38,414,110,544,434,0.53,221,606.5,118,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/G234-HP/
+5f4294d20002310000000072,Contrail Rockets,G300-PVC,G300,hybrid,G,38,406,215,535,320,0.25,288,689,100,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/G300-PVC/
+5f4294d20002310000000073,AeroTech,H45W,H45,SU,H,38,194,197.4,294.8,97.4,6,45,102,289,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/AeroTech/H45W/
+5f4294d20002310000000074,Ellis Mountain,H48,H48,SU,H,38,172,145,292,147,4.4,48,101,249,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Ellis/H48/
+5f4294d20002310000000076,AeroTech,H55W,H55,SU,H,29,191,99.7,188.2,88.5,2.45,55,113.3,162.3,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/AeroTech/H55W/
+5f4294d20002310000000077,R.A.T.T. Works,H70,H70,hybrid,H,29,457,145.2,352,206.8,3.6,70,204.3,207.5,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/RATT/H70/
+5f4294d20002310000000078,Propulsion Polymers,240NS-H70,H70,hybrid,H,38,464,318.3,626.6,308.3,3.16,72,171,237,Canadian Association of Rocketry,OOP,http://www.thrustcurve.org/motors/PP/240NS-H70/
+5f4294d20002310000000079,AeroTech,H70W,H70,SU,H,29,229,126,224,98,2,70,174,215,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/AeroTech/H70W/
+5f4294d2000231000000007a,AeroTech,H73J,H73,reload,H,38,152,142.7,309.1,166.4,2.55,73,97.1,185.6,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H73J/
+5f4294d2000231000000007b,Sky Ripper Systems,H78,H78,hybrid,H,29,523,5,284,279,2.75,78,150.4,172.9,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/SkyR/H78/
+5f4294d2000231000000007c,AeroTech,H97J,H97,reload,H,29,238,137.1,277.8,140.7,2.23,97,111.5,177.3,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H97J/
+5f4294d2000231000000007d,West Coast Hybrids,246H100-P,H100,hybrid,H,38,403,145.6,450,304.4,2.56,96.9,174.9,266,Canadian Association of Rocketry,OOP,http://www.thrustcurve.org/motors/WCH/246H100-P/
+5f4294d2000231000000007e,AeroTech,H112J,H112,reload,H,38,191,191.2,379.5,188.3,2.92,112,121.7,261.1,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H112J/
+5f4294d2000231000000007f,Contrail Rockets,H121-HP,H121,hybrid,H,38,516,110,612,502,1.85,121,294,225,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/H121-HP/
+5f4294d20002310000000080,AeroTech,H123W,H123,reload,H,38,152,128.7,275,146.3,1.76,123,174.2,223.6,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H123W/
+5f4294d20002310000000081,Sky Ripper Systems,H124,H124,hybrid,H,38,533,142,664,522,1.7,124,335.3,224.5,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/SkyR/H124/
+5f4294d20002310000000082,AeroTech,H125W,H125,SU,H,29,330,187.9,322.6,134.7,2.6,125,307,299.4,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/AeroTech/H125W/
+5f4294d20002310000000083,AeroTech,H128W,H128,reload,H,29,194,94.2,206,111.8,1.27,128,168.7,172.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H128W/
+5f4294d20002310000000084,Contrail Rockets,H141-PVC,H141,hybrid,H,38,508,125,612,487,1.7,141,297,247,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/H141-PVC/
+5f4294d20002310000000085,Cesaroni Technology,247H143-13A,H143,reload,H,38,185,165.4,347,181.6,1.73,142.4,167,247,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/247H143-13A/
+5f4294d20002310000000086,Loki Research,H144-LW,H144,reload,H,38,190,126,336,210,1.53,155,254,239.3,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/H144-LW/
+5f4294d20002310000000087,AeroTech,H148R,H148,reload,H,38,152,122,309.1,187.1,1.392,148,,206,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H148R/
+5f4294d20002310000000088,Cesaroni Technology,H153,H153,reload,H,38,185,143.9,303.9,160.0,1.75,153,188.3,258,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Cesaroni/H153/
+5f4294d20002310000000089,Sky Ripper Systems,H155,H155,hybrid,H,38,533,142,664,522,1.69,155,416.8,228.7,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/SkyR/H155/
+5f4294d2000231000000008a,AeroTech,H165R,H165,reload,H,29,194,90,201.6,111.6,1,165,,165,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H165R/
+5f4294d2000231000000008b,AeroTech,H180W,H180,reload,H,29,238,123.9,252,128.1,1.3,180,228.5,217.7,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H180W/
+5f4294d2000231000000008c,AeroTech,H210R,H210,reload,H,29,238,106.4,246.4,140.0,1,215.4,275.7,215.4,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/H210R/
+5f4294d2000231000000008d,Contrail Rockets,H211-PVC,H211,hybrid,H,38,516,125,600,475,0.97,211,674,206,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/H211-PVC/
+5f4294d2000231000000008e,AeroTech,H220T,H220,reload,H,29,238,106.4,250,143.6,1,220,275.5,220,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/H220T/
+5f4294d2000231000000008f,Contrail Rockets,H222-HP,H222,hybrid,H,38,407,22,520,498,0.7,225,619,161,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/H222-HP/
+5f4294d20002310000000090,AeroTech,H238T,H238,reload,H,29,194,83.4,196,112.6,0.71,238,263.4,165.5,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H238T/
+5f4294d20002310000000091,AeroTech,H242T,H242,reload,H,38,152,114.7,264,149.3,1.06,242,276.6,231.7,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H242T/
+5f4294d20002310000000092,Contrail Rockets,H246-HP,H246,hybrid,H,38,508,110,598,488,0.9,238,653,222,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/H246-HP/
+5f4294d20002310000000093,AeroTech,H268R,H268,reload,H,29,333,166,358.4,192.4,1.19,268,,320,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/H268R/
+5f4294d20002310000000094,Ellis Mountain,H275,H275,SU,H,29,275,163,255,92,1.1,275,641.6,293.5,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Ellis/H275/
+5f4294d20002310000000095,Contrail Rockets,H277-HP,H277,hybrid,H,38,719,110,710,600,1.15,252,793,292,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/H277-HP/
+5f4294d20002310000000096,Contrail Rockets,H300-HP,H300,hybrid,H,38,508,110,612,502,0.62,259,710,161,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/H300-HP/
+5f4294d20002310000000097,Contrail Rockets,H303-PVC,H303,hybrid,H,38,508,125,589,464,0.6,283,752,172,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/H303-PVC/
+5f4294d20002310000000099,Loki Research,H500-LW,H500,reload,H,38,295,160,460,300,0.634,500,,317,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Loki/H500-LW/
+5f4294d2000231000000009b,AeroTech,H669N,H669,reload,H,38,152,98,252,154,0.339,651.4,961.5,221,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H669N/
+5f4294d2000231000000009c,AeroTech,H999N,H999,reload,H,38,203,147,331,184,0.3202,999,1710,319.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H999N/
+5f4294d2000231000000009d,AeroTech,I65W,I65,SU,I,54,235,369.7,761.6,391.9,8.26,76.33,150.1,630.5,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AeroTech/I65W/
+5f4294d2000231000000009f,R.A.T.T. Works,I80,I80,hybrid,I,29,730,221.8,553,331.2,5.8,80,104.4,359.5,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/RATT/I80/
+5f4294d200023100000000a0,Propulsion Polymers,460NS-I80,I80,hybrid,I,38,646,332.4,842.4,510.0,5.75,80,198.8,460,Canadian Association of Rocketry,OOP,http://www.thrustcurve.org/motors/PP/460NS-I80/
+5f4294d200023100000000a1,R.A.T.T. Works,I90L,I90,hybrid,I,29,921,289.3,684.5,395.2,5.391,90,,485.2,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/RATT/I90L/
+5f4294d200023100000000a2,West Coast Hybrids,499I110-P,I110,hybrid,I,38,606,327,824,497,4.64,108.5,162.6,499.7,Canadian Association of Rocketry,OOP,http://www.thrustcurve.org/motors/WCH/499I110-P/
+5f4294d200023100000000a3,Sky Ripper Systems,I117,I117,hybrid,I,38,914,370,1133,763,4.4,117,435.6,591.6,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/SkyR/I117/
+5f4294d200023100000000a4,Sky Ripper Systems,I119,I119,hybrid,I,38,711,264,967,703,3,119,454.4,407,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/SkyR/I119/
+5f4294d200023100000000a7,AeroTech,I132W,I132,SU,I,38,335,376.4,512.1,135.7,4.83,132,512.9,610.7,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/AeroTech/I132W/
+5f4294d200023100000000a8,Ellis Mountain,I134,I134,SU,I,38,355,300.5,581,280.5,5.15,134,268.8,444.9,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Ellis/I134/
+5f4294d200023100000000ab,Sky Ripper Systems,I147,I147,hybrid,I,38,711,264,967,703,3.5,147,497.3,519.5,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/SkyR/I147/
+5f4294d200023100000000ac,Ellis Mountain,I150,I150,reload,I,38,229,171.8,422,250.2,2.75,150,155.5,346.2,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Ellis/I150/
+5f4294d200023100000000ad,AeroTech,I154J,I154,reload,I,38,241,252.8,491.9,239.1,2.99,154,170.5,378,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I154J/
+5f4294d200023100000000ae,Contrail Rockets,I155-HP,I155,hybrid,I,38,719,110,725,615,3.5,155,355,541,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/I155-HP/
+5f4294d200023100000000af,Propulsion Polymers,484NS-I160,I160,hybrid,I,38,646,307.7,856.4,548.7,3.13,155,299,484,Canadian Association of Rocketry,OOP,http://www.thrustcurve.org/motors/PP/484NS-I160/
+5f4294d200023100000000b0,Ellis Mountain,I160,I160,reload,I,38,280,231.9,516,284.1,3.5,160,265.3,462.7,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Ellis/I160/
+5f4294d200023100000000b1,AeroTech,I161W,I161,reload,I,38,191,193.2,366,172.8,1.82,161,266.6,328.7,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I161W/
+5f4294d200023100000000b2,Cesaroni Technology,382I170-14A,I170,reload,I,38,245,187.5,392,204.5,2.26,169.2,260.6,382,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/382I170-14A/
+5f4294d200023100000000b4,AeroTech,I195J,I195,reload,I,38,299,301,572,271,2.1,195,216.3,426.1,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I195J/
+5f4294d200023100000000b5,AeroTech,I200W,I200,reload,I,29,333,187.3,357.5,170.2,1.65,200,463.3,324.5,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I200W/
+5f4294d200023100000000b7,Cesaroni Technology,I205,I205,reload,I,38,244,206.1,402.2,196.1,1.88,205,236,380.9,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Cesaroni/I205/
+5f4294d200023100000000b8,Contrail Rockets,I210-PVC,I210,hybrid,I,38,922,125,870,745,2.72,182,648,497,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/I210-PVC/
+5f4294d200023100000000b9,AeroTech,I211W,I211,reload,I,38,248,251.3,455,203.7,1.72,211,399.5,441.6,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I211W/
+5f4294d200023100000000ba,Cesaroni Technology,364I212-14A,I212,reload,I,38,244,248.1,475,226.9,1.71,212.7,255.2,364,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/364I212-14A/
+5f4294d200023100000000bb,AeroTech,I218R,I218,reload,I,38,203,172.7,371.8,199.1,1.51,218,,330,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/I218R/
+5f4294d200023100000000bc,Contrail Rockets,I221-PVC,I221,hybrid,I,38,719,125,710,585,1.74,203,433,355,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/I221-PVC/
+5f4294d200023100000000bf,Ellis Mountain,I230,I230,reload,I,38,331,292,610,318,3.07,230,359.2,540,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Ellis/I230/
+5f4294d200023100000000c0,Cesaroni Technology,I240,I240,reload,I,38,302,279,503.6,224.6,2,240,279,556,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Cesaroni/I240/
+5f4294d200023100000000c5,AeroTech,I284W,I284,reload,I,38,299,315.9,555.5,239.6,1.94,284,570.6,607.3,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I284W/
+5f4294d200023100000000c6,Cesaroni Technology,512I285-15A,I285,reload,I,38,302,272.4,505.9,233.5,1.91,285,350.6,510.1,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/512I285-15A/
+5f4294d200023100000000c7,AeroTech,I285R,I285,reload,I,38,250,230.2,492.8,262.6,1.47,285,,420,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/I285R/
+5f4294d200023100000000c9,Cesaroni Technology,486I287-15A,I287,reload,I,38,302,330.8,605,274.2,1.7,286.2,344.2,486,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/486I287-15A/
+5f4294d200023100000000cb,AeroTech,I300T,I300,reload,I,38,250,221.6,441,219.4,1.42,300.4,474.4,426.5,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/I300T/
+5f4294d200023100000000cc,Contrail Rockets,I307-HP,I307,hybrid,I,38,922,110,810,700,1.85,308,777,573,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/I307-HP/
+5f4294d200023100000000cd,Hypertek,440CC172J-I310,I310,hybrid,I,54,645,401.2,1305,903.8,1.853,310,,574.5,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Hypertek/440CC172J-I310/
+5f4294d200023100000000d0,Contrail Rockets,I333-PVC,I333,hybrid,I,38,992,184,929,745,1.7,329,853,556,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/I333-PVC/
+5f4294d200023100000000d1,Cesaroni Technology,601I350-16A,I350,reload,I,38,360,413.5,782,368.5,1.71,352.1,399.7,601,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/601I350-16A/
+5f4294d200023100000000d3,AeroTech,I357T,I357,reload,I,38,203,174.4,343,168.6,1,357,432.8,342,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I357T/
+5f4294d200023100000000d5,AeroTech,I366R,I366,reload,I,38,299,300,555.5,255.5,1.52,355,507,539,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I366R/
+5f4294d200023100000000d7,Animal Motor Works,GG-38-640,I375,reload,I,38,370,340.2,733.8,393.6,1.57,375,,596,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/GG-38-640/
+5f4294d200023100000000d8,Contrail Rockets,I400-HP,I400,hybrid,I,38,922,166,925,759,1,398,1006,432,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/I400-HP/
+5f4294d200023100000000d9,Loki Research,I405-LW,I405,reload,I,38,305,252,543,291,1.2,405,787.8,493.2,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/I405-LW/
+5f4294d200023100000000da,AeroTech,I435T,I435,reload,I,38,299,269.9,518,248.1,1.1,435,785.6,568.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I435T/
+5f4294d200023100000000dc,Contrail Rockets,I500-HP,I500,hybrid,I,38,719,166,800,634,0.7,479,1069,336,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/I500-HP/
+5f4294d200023100000000dd,Contrail Rockets,I727-HP,I727,hybrid,I,38,922,166,929,763,0.84,725,1662,611,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/I727-HP/
+5f4294d200023100000000de,Contrail Rockets,I747-HP,I747,hybrid,I,38,719,166,839,673,0.59,732,464,431,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/I747-HP/
+5f4294d200023100000000df,AeroTech,J90W,J90,reload,J,54,243,426,852.5,426.5,6.85,90,188,707,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J90W/
+5f4294d200023100000000e0,Ellis Mountain,J110,J110,SU,J,54,276,421,875,454,6.8,110,222,751.2,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Ellis/J110/
+5f4294d200023100000000e1,Hypertek,440CC076J-J115,J115,hybrid,J,54,614,415.9,1282,866.1,5.858,115,,673.7,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/440CC076J-J115/
+5f4294d200023100000000e2,Hypertek,440CC076JFX-J120FX,J120,hybrid,J,54,614,446.2,1293,846.8,6.313,120,,757.5,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/440CC076JFX-J120FX/
+5f4294d200023100000000e3,AeroTech,J125W,J125,SU,J,54,368,638.7,1288,649.3,7.75,125,338.9,1202,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/AeroTech/J125W/
+5f4294d200023100000000e4,AeroTech,J135W,J135,reload,J,54,368,633,1141,508,6.83,157,274,1069,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J135W/
+5f4294d200023100000000e5,Propulsion Polymers,664NS-J140,J140,hybrid,J,38,881,538.5,1166,627.5,4.92,134,201.6,664,Canadian Association of Rocketry,OOP,http://www.thrustcurve.org/motors/PP/664NS-J140/
+5f4294d200023100000000e6,Sky Ripper Systems,J144,J144,hybrid,J,38,914,370,1133,763,4.854,144,,699,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/SkyR/J144/
+5f4294d200023100000000e7,AeroTech,J145H_2JET_STD,J145,hybrid,J,54,709,409.5,1797,1387.5,5.65,145,303.3,825.7,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/AeroTech/J145H_2JET_STD/
+5f4294d200023100000000e8,Ellis Mountain,J148,J148,reload,J,54,356,357.2,1179,821.8,6.1,148,182.3,903.4,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Ellis/J148/
+5f4294d200023100000000e9,Contrail Rockets,J150-HP,J150,hybrid,J,38,922,110,889,779,4.1,155,490,654,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/J150-HP/
+5f4294d200023100000000ea,Hypertek,440CC086J-J150,J150,hybrid,J,54,645,433.5,1306,872.5,5.009,150,,751.4,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Hypertek/440CC086J-J150/
+5f4294d200023100000000eb,R.A.T.T. Works,J160,J160,hybrid,J,38,1219,4.3,544,539.7,5.1,160,410.7,667.7,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/RATT/J160/
+5f4294d200023100000000ec,Hypertek,440CC098J-J170,J170,hybrid,J,54,614,407.5,1282,874.5,4.282,170,,728,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/440CC098J-J170/
+5f4294d200023100000000ee,AeroTech,J180T,J180,reload,J,54,230,437.1,809.1,372.0,4.5,180,392,764,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J180T/
+5f4294d200023100000000ef,Hypertek,440CC098JFX-J190FX,J190,hybrid,J,54,614,443.3,1293,849.7,4.353,190,,827,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/440CC098JFX-J190FX/
+5f4294d200023100000000f0,Cesaroni Technology,836J210-16A,J210,reload,J,54,236,396,842,446,3.99,210,335,836,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/836J210-16A/
+5f4294d200023100000000f1,AeroTech,J210H_4JET_STD,J210,hybrid,J,54,709,471,1497,1026,4,213.5,651.8,853.8,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/AeroTech/J210H_4JET_STD/
+5f4294d200023100000000f2,Hypertek,440CC110J-J220,J220,hybrid,J,54,645,422.6,1305,882.4,3.277,220,,720.9,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Hypertek/440CC110J-J220/
+5f4294d200023100000000f3,Contrail Rockets,J222-HP,J222,hybrid,J,38,1227,110,1043,933,4.3,216,786,928,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/J222-HP/
+5f4294d200023100000000f4,Ellis Mountain,J228,J228,SU,J,38,562,569,839,270,5,228,616,1115,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Ellis/J228/
+5f4294d200023100000000f5,Contrail Rockets,J234-BG,J234,hybrid,J,54,9122,450,1764,1314,4.3,240,567.6,1033,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/J234-BG/
+5f4294d200023100000000f6,Contrail Rockets,J242-PVC,J242,hybrid,J,38,1227,110,1065,955,3.1,242,875,752,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/J242-PVC/
+5f4294d200023100000000f7,Contrail Rockets,J245-BG,J245,hybrid,J,54,719,450,1550,1100,2.62,245.3,681.1,643.5,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/J245-BG/
+5f4294d200023100000000f8,Contrail Rockets,J246-HP,J246,hybrid,J,38,922,110,861,751,2.8,238,490,673,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/J246-HP/
+5f4294d200023100000000f9,Contrail Rockets,I250-HP,I250,hybrid,I,38,719,110,724,614,1.7,255,736,430,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/I250-HP/
+5f4294d200023100000000fa,Hypertek,440CC125J-J250,J250,hybrid,J,54,614,404.6,1292,887.4,2.978,250,,744.5,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/440CC125J-J250/
+5f4294d200023100000000fb,AeroTech,J260HW_3JET_EFX,J260,hybrid,J,54,709,558,1574,1016,4.5,260.1,599,1170,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/AeroTech/J260HW_3JET_EFX/
+5f4294d200023100000000fc,Ellis Mountain,J270,J270,reload,J,38,384,347.1,712,364.9,3.47,270,427.6,648.5,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Ellis/J270/
+5f4294d200023100000000fd,Hypertek,440CC125JFX-J270FX,J270,hybrid,J,54,614,423.2,1296,872.8,2.971,270,,802.2,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/440CC125JFX-J270FX/
+5f4294d200023100000000ff,AeroTech,J275W,J275,reload,J,54,230,472,864.2,392.2,3.3,275,370,774,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J275W/
+5f4294d20002310000000100,Cesaroni Technology,716J280-16A,J280,reload,J,54,236,512,954,442,2.559,280,,716.5,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/716J280-16A/
+5f4294d20002310000000101,Cesaroni Technology,648J285-15A,J285,reload,J,38,360,312.5,595,282.5,2.26,287.5,369.3,648,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/648J285-15A/
+5f4294d20002310000000103,Cesaroni Technology,1195J295-16A,J295,reload,J,54,320,594,1119,525,4,298,450.5,1196,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1195J295-16A/
+5f4294d20002310000000105,Cesaroni Technology,J300,J300,reload,J,38,360,345.4,606.6,261.2,2.05,300,552,694,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Cesaroni/J300/
+5f4294d20002310000000106,AeroTech,J315R,J315,reload,J,54,230,438,851.2,413.2,2.423,315,,763.3,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J315R/
+5f4294d20002310000000107,Hypertek,835CC172J-J317,J317,hybrid,J,81,552,711.9,1758,1046.1,3.151,317,,998.8,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/835CC172J-J317/
+5f4294d20002310000000108,Cesaroni Technology,765J330-16A,J330,reload,J,38,419,375,702,327,2.26,325.3,459.3,765,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/765J330-16A/
+5f4294d20002310000000109,Ellis Mountain,J330,J330,reload,J,38,433,411.9,788,376.1,3.64,330,660.7,737.8,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Ellis/J330/
+5f4294d2000231000000010a,Hypertek,835CC172JFX-J330FX,J330,hybrid,J,54,762,738,1777,1039,3.19,330,,1051,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/835CC172JFX-J330FX/
+5f4294d2000231000000010b,Contrail Rockets,J333-HP,J333,hybrid,J,38,1227,110,1064,954,2.4,305,1227,733,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/J333-HP/
+5f4294d2000231000000010c,Contrail Rockets,J345-PVC,J345,hybrid,J,38,1227,184,1118,934,2.7,318,1222,891,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/J345-PVC/
+5f4294d2000231000000010d,AeroTech,J350W,J350,reload,J,38,337,375.1,665,289.9,1.5,445,822.5,700,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J350W/
+5f4294d2000231000000010f,Contrail Rockets,J355-BG,J355,hybrid,J,54,719,450,1564,1114,1.91,354.9,803.1,678.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/J355-BG/
+5f4294d20002310000000110,Animal Motor Works,WT-54-1050,J357,reload,J,54,326,548.1,1210,661.9,2.95,338.7,402.4,998.4,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/WT-54-1050/
+5f4294d20002310000000111,Contrail Rockets,J358-BG,J358,hybrid,J,54,922,450,1743,1293,2.69,340.8,1147,913.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/J358-BG/
+5f4294d20002310000000112,Cesaroni Technology,J360,J360,reload,J,38,419,413.1,709.2,296.1,1.9,360,828,826,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Cesaroni/J360/
+5f4294d20002310000000113,Animal Motor Works,SK-54-1400,J365,reload,J,54,403,702.3,1459,756.7,3.16,365,,1125,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/SK-54-1400/
+5f4294d20002310000000115,Cesaroni Technology,1043J380-16A,J380,reload,J,54,320,769,1293,524,2.73,382,434.6,1043,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1043J380-16A/
+5f4294d20002310000000118,Cesaroni Technology,700J400-16A,J400,reload,J,38,419,392,702,310,1.75,402.1,482.1,700,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/700J400-16A/
+5f4294d2000231000000011a,AeroTech,J415W,J415,reload,J,54,314,693.3,1168,474.7,2.88,415,732.8,1232,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J415W/
+5f4294d2000231000000011c,AeroTech,J420R,J420,reload,J,38,337,345,649.6,304.6,1.567,420,,658,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J420R/
+5f4294d2000231000000011d,Animal Motor Works,BB-38-640,J440,reload,J,38,370,313.1,698.5,385.4,1.5,440,,653,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/BB-38-640/
+5f4294d2000231000000011e,Animal Motor Works,ST-54-1050,J450,reload,J,54,326,533.1,1196,662.9,2.33,459.1,563.2,1070,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/ST-54-1050/
+5f4294d2000231000000011f,AeroTech,J460T,J460,reload,J,54,230,415.4,789,373.6,1.81,460,870.5,805.5,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J460T/
+5f4294d20002310000000122,Loki Research,J525-LW,J525,reload,J,54,330,625,1240,615,2.1,525,640.8,1113,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/J525-LW/
+5f4294d20002310000000123,Loki Research,J528-LW,J528,reload,J,38,419,374,745,371,1.2,528,896,741,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/J528-LW/
+5f4294d20002310000000124,AeroTech,J540R,J540,reload,J,54,314,679,1084,405,2.15,540,,1161,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J540R/
+5f4294d20002310000000125,Contrail Rockets,J555-HP,J555,hybrid,J,38,1227,166,1132,966,1.6,497,2500,795,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/J555-HP/
+5f4294d20002310000000126,AeroTech,J570W,J570,reload,J,38,479,535.8,902,366.2,1.91,509.3,1143,973.1,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J570W/
+5f4294d20002310000000128,Contrail Rockets,J642-BG,J642,hybrid,J,54,922,450,1791,1341,1.72,633.7,1494,1093,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/J642-BG/
+5f4294d20002310000000129,AeroTech,J800T,J800,reload,J,54,316,618,1086,468,1.76,696.5,1001,1229,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J800T/
+5f4294d2000231000000012a,Contrail Rockets,J800-HP,J800,hybrid,J,38,1227,166,1148,982,1.2,758,4840,928,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/J800-HP/
+5f4294d2000231000000012d,AeroTech,K185W,K185,reload,K,54,437,836.8,1434,597.2,6.87,185,404.7,1417,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K185W/
+5f4294d2000231000000012e,Contrail Rockets,K234-BG,K234,hybrid,K,54,1263,450,2063,1613,7.04,235,477.5,1657,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/K234-BG/
+5f4294d2000231000000012f,Hypertek,835CC125J-K240,K240,hybrid,K,54,815,799.2,1807,1007.8,5.38,240,,1292,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/835CC125J-K240/
+5f4294d20002310000000130,R.A.T.T. Works,K240H,K240,hybrid,K,64,908,1292,2814,1522,7.686,240,,1845,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/RATT/K240H/
+5f4294d20002310000000131,Loki Research,K250-LW,K250,reload,K,54,499,975,1791,816,6.48,250,728.3,1608,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/K250-LW/
+5f4294d20002310000000132,AeroTech,K250W,K250,SU,K,54,673,1434,2211,777,9,250,545.8,2353,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K250W/
+5f4294d20002310000000135,Contrail Rockets,K300-BS,K300,hybrid,K,75,1016,580,4059,3479,6.5,293,690,1909,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/K300-BS/
+5f4294d20002310000000136,Contrail Rockets,K321-BG,K321,hybrid,K,54,1220,450,2043,1593,4.89,320.5,738,1570,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/K321-BG/
+5f4294d20002310000000137,Loki Research,K350-LW,K350,reload,K,54,736,1406,2540,1134,6.36,350,1329,2527,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/K350-LW/
+5f4294d2000231000000013a,Contrail Rockets,K404-SP,K404,hybrid,K,75,1016,703,4150,3447,6.4,379,1036,2441,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/K404-SP/
+5f4294d2000231000000013b,Cesaroni Technology,1635K445-17A,K445,reload,K,54,404,792,1398,606,3.67,445,664.8,1636,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1635K445-17A/
+5f4294d2000231000000013d,Contrail Rockets,K456-BG,K456,hybrid,K,75,813,580,3704,3124,3.7,439,1422,1628,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/K456-BG/
+5f4294d2000231000000013e,AeroTech,K458W,K458,reload,K,98,275,1425,3164,1739,6,458,585.8,2465,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K458W/
+5f4294d20002310000000140,Ellis Mountain,K475,K475,reload,K,54,664,1133,2168,1035,5.1,475,885.9,2435,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Ellis/K475/
+5f4294d20002310000000142,AeroTech,K485H-3JET,K485,hybrid,K,54,699,923.4,2220,1296.6,3.5,485,851.1,1687,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/AeroTech/K485H-3JET/
+5f4294d20002310000000143,Cesaroni Technology,2486K510-P,K510,reload,K,75,350,1197,2590,1393,4.84,514,689.8,2486,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2486K510-P/
+5f4294d20002310000000145,Cesaroni Technology,1412K530-16A,K530,reload,K,54,404,1025,1640,615,2.67,529,596.4,1412,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1412K530-16A/
+5f4294d20002310000000146,AeroTech,K550W,K550,reload,K,54,410,889.1,1487,597.9,3.879,396.8,655.3,1539,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K550W/
+5f4294d20002310000000149,AeroTech,K560W,K560,reload,K,75,396,1425,2744,1319,4.09,560,753.7,2417,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K560W/
+5f4294d2000231000000014a,Cesaroni Technology,2060K570-17A,K570,reload,K,54,488,990,1685,695,3.59,574,892.7,2063,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2060K570-17A/
+5f4294d2000231000000014b,Animal Motor Works,WT-54-1750,K570,reload,K,54,492,914.6,1815,900.4,3.04,559.1,751.5,1697,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/WT-54-1750/
+5f4294d2000231000000014c,Cesaroni Technology,2493K575-P,K575,reload,K,75,395,1720,3143,1423,4.31,578,667.3,2493,Canadian Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Cesaroni/2493K575-P/
+5f4294d2000231000000014d,Kosdon by AeroTech,K600F,K600,reload,K,54,403,724.3,1416,691.7,2.38,600,874,1429,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/KBA/K600F/
+5f4294d2000231000000014e,Animal Motor Works,WT-75-2500,K600,reload,K,75,368,1223,2913,1690,4.07,614.1,766.4,2499,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/WT-75-2500/
+5f4294d20002310000000150,Contrail Rockets,K630-SP,K630,hybrid,K,75,813,515,3550,3035,2.2,609.4,973,1341,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/K630-SP/
+5f4294d20002310000000152,Cesaroni Technology,1750K650-16A,K650,reload,K,54,488,1281,1990,709,2.66,656,728.7,1750,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1750K650-16A/
+5f4294d20002310000000153,AeroTech,K650T,K650,reload,K,98,289,1280,2935,1655,3.67,650,752.8,2406,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K650T/
+5f4294d20002310000000154,Cesaroni Technology,2437K660-17A,K660,reload,K,54,572,1177,1949,772,3.69,659,1079,2437,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2437K660-17A/
+5f4294d20002310000000155,Contrail Rockets,K678-BG,K678,hybrid,K,75,1016,580,4050,3470,2.8,661,2342,1847,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/K678-BG/
+5f4294d20002310000000156,Animal Motor Works,GG-54-1750,K670,reload,K,54,492,1014,1915,901,2.62,668.4,804.6,1751,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/GG-54-1750/
+5f4294d20002310000000157,AeroTech,K680R,K680,reload,K,98,289,1316,3035,1719,3.49,680,835,2358,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K680R/
+5f4294d20002310000000158,AeroTech,K695R,K695,reload,K,54,410,903,1487,584,2.178,695,,1514,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K695R/
+5f4294d2000231000000015a,AeroTech,K700W,K700,reload,K,54,568,1303,2035,732,3.51,700,1617,2261,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K700W/
+5f4294d2000231000000015b,Contrail Rockets,K707-BG,K707,hybrid,K,75,813,159,3674,3515,1.98,698,1486,1386,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/K707-BG/
+5f4294d2000231000000015c,Contrail Rockets,K777-SP,K777,hybrid,K,75,1016,645,4050,3405,2.6,695,1908,1833,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/K777-SP/
+5f4294d2000231000000015d,AeroTech,K780R,K780,reload,K,75,395,1268,2934,1666,2.98,780,965,2371,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K780R/
+5f4294d2000231000000015f,Animal Motor Works,ST-54-1750,K950,reload,K,54,492,887.4,1795,907.6,1.97,943.5,1205,1859,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/ST-54-1750/
+5f4294d20002310000000160,Loki Research,K960-LW,K960,reload,K,54,499,930,1746,816,1.98,960,1529,1946,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/K960-LW/
+5f4294d20002310000000161,Animal Motor Works,WT-54-2550,K975,reload,K,54,728,1357,2599,1242,2.51,976.4,1291,2454,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/WT-54-2550/
+5f4294d20002310000000164,AeroTech,K1050W-SU,K1050,SU,K,54,676,1362,2128,766,2.28,1050,2164,2530,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/AeroTech/K1050W-SU/
+5f4294d20002310000000166,AeroTech,K1100T,K1100,reload,K,54,398,773.3,1336,562.7,1.61,1100,1245,1472,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K1100T/
+5f4294d20002310000000167,AeroTech,K1275R,K1275,reload,K,54,568,1222,1986,764,1.75,1275,1554,2225,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K1275R/
+5f4294d20002310000000169,Hypertek,1685CC098L-L200,L200,hybrid,L,75,1031,1614,3895,2281,13.2,200,,2639,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/1685CC098L-L200/
+5f4294d2000231000000016a,Hypertek,1685CC098LFX-L225FX,L225,hybrid,L,75,1031,1688,3948,2260,12.39,225,,2789,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/1685CC098LFX-L225FX/
+5f4294d2000231000000016b,Contrail Rockets,L2525-GF,L2525,hybrid,L,75,1524,1306,5579,4273,1.9,2456,4906,4677,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/L2525-GF/
+5f4294d2000231000000016c,Ellis Mountain,L330,L330,reload,L,76,381,1490,2670,1180,7.3,330,484.6,2973,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Ellis/L330/
+5f4294d2000231000000016d,Hypertek,1685CC125L-L350,L350,hybrid,L,75,1031,1620,3903,2283,8.694,350,,3043,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/1685CC125L-L350/
+5f4294d2000231000000016e,Hypertek,1685CC125LFX-L355FX,L355,hybrid,L,75,1031,1638,3954,2316,8.031,355,,2851,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/1685CC125LFX-L355FX/
+5f4294d2000231000000016f,Contrail Rockets,L369-SP,L369,hybrid,L,75,813,785,4800,4015,10.58,361.7,651.9,3829,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/L369-SP/
+5f4294d20002310000000170,Hypertek,1685CC172L-L475,L475,hybrid,L,75,1031,1543,3898,2355,5.841,475,,2774,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/1685CC172L-L475/
+5f4294d20002310000000171,Hypertek,1685CC172LFX-L535FX,L535,hybrid,L,75,1031,1616,3948,2332,5.597,535,,2994,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/1685CC172LFX-L535FX/
+5f4294d20002310000000172,Hypertek,2800CC172L-L540,L540,hybrid,L,75,1387,2559,5656,3097,8.546,540,,4615,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/2800CC172L-L540/
+5f4294d20002310000000173,Hypertek,1685CCRGL-L550,L550,hybrid,L,75,1031,1552,3898,2346,5.627,550,,3095,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/1685CCRGL-L550/
+5f4294d20002310000000174,Hypertek,2800CC172LFX-L570FX,L570,hybrid,L,75,1387,2608,5706,3098,8.273,570,,4716,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/2800CC172LFX-L570FX/
+5f4294d20002310000000175,Hypertek,2800CCRGL-L575,L575,hybrid,L,75,1387,2553,5653,3100,8.402,575,,4831,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/2800CCRGL-L575/
+5f4294d20002310000000176,R.A.T.T. Works,L600,L600,hybrid,L,64,1066,2200,2200,0,7.1,600,2072,3152,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/RATT/L600/
+5f4294d20002310000000177,Ellis Mountain,L600,L600,reload,L,76,584,2473,4120,1647,8,600,1056,4995,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Ellis/L600/
+5f4294d20002310000000178,Hypertek,1685CCRGLFX-L610FX,L610,hybrid,L,75,1031,1603,3951,2348,5.133,610,,3131,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/1685CCRGLFX-L610FX/
+5f4294d20002310000000179,Hypertek,2800CCRGLFX-L625FX,L625,hybrid,L,75,1387,2602,5706,3104,7.921,625,,4951,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/2800CCRGLFX-L625FX/
+5f4294d2000231000000017c,Cesaroni Technology,2765L730-P,L730,reload,L,54,649,1351,2247,896,3.77,733,1215,2765,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2765L730-P/
+5f4294d2000231000000017e,Animal Motor Works,WT-75-3500,L777,reload,L,75,497,1762,3699,1937,4.05,774.5,1000,3137,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/WT-75-3500/
+5f4294d2000231000000017f,Cesaroni Technology,3757L800-P,L800,reload,L,75,486,1795,3511,1716,4.67,804,1286,3757,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/3757L800-P/
+5f4294d20002310000000180,Contrail Rockets,L800-BG,L800,hybrid,L,75,1372,3200,4726,1526,4.6,813,1608,3759,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/L800-BG/
+5f4294d20002310000000181,AeroTech,L850W,L850,reload,L,75,531,2095,3742,1647,4.42,850,1866,3646,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L850W/
+5f4294d20002310000000182,Cesaroni Technology,3762L890-P,L890,reload,L,75,530,2580,4346,1766,4.22,890,1228,3762,Canadian Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Cesaroni/3762L890-P/
+5f4294d20002310000000184,Loki Research,L930-LW,L930,reload,L,76,499,1905,3538,1633,3.79,930,1137,3587,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/L930-LW/
+5f4294d20002310000000185,AeroTech,L952W,L952,reload,L,98,427,2750,5012,2262,6.15,952,1022,4656,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L952W/
+5f4294d20002310000000187,Kosdon by AeroTech,L1000S,L1000,reload,L,54,728,1301,2325,1024,2.6,1000,1738,2592,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/KBA/L1000S/
+5f4294d20002310000000188,Animal Motor Works,GG-75-3500,L1060,reload,L,75,497,1919,3939,2020,3.4,1065,1298,3623,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/GG-75-3500/
+5f4294d2000231000000018a,Cesaroni Technology,4815L1090-P,L1090,reload,L,75,665,3440,5461,2021,4.43,1090,1702,4815,Canadian Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Cesaroni/4815L1090-P/
+5f4294d2000231000000018d,Cesaroni Technology,5015L1115-P,L1115,reload,L,75,621,2394,4404,2010,4.48,1119,1713,5015,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/5015L1115-P/
+5f4294d2000231000000018e,AeroTech,L1120W,L1120,reload,L,75,665,2778,4658,1880,4.43,1120,1794,4947,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/AeroTech/L1120W/
+5f4294d2000231000000018f,AeroTech,L1150R,L1150,reload,L,75,530,1902,3674,1772,3.07,1150,1346,3517,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L1150R/
+5f4294d20002310000000190,Contrail Rockets,L1222-SM,L1222,hybrid,L,75,1371,786,4989,4203,3.1,1173,2892,3682,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/L1222-SM/
+5f4294d20002310000000192,AeroTech,L1300R,L1300,reload,L,98,443,2632,4884,2252,3.513,1300,1552,4567,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L1300R/
+5f4294d20002310000000193,Loki Research,L1400-LW,L1400,reload,L,54,736,1400,2540,1140,2,1400,2711,2851,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/L1400-LW/
+5f4294d20002310000000195,AeroTech,L1420R,L1420,reload,L,75,665,2560,4562,2002,3.24,1420,1814,4603,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L1420R/
+5f4294d20002310000000196,AeroTech,L1500T,L1500,reload,L,98,443,2491,4659,2168,3.47,1500,1752,5089,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L1500T/
+5f4294d20002310000000197,Cesaroni Technology,7400M520-P,M520,reload,M,98,548,3658,6693,3035,13.81,542,1184,7441,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/7400M520-P/
+5f4294d20002310000000198,Contrail Rockets,M711-BS,M711,hybrid,M,75,1371,727,4900,4173,7.22,762.4,1872,5507,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/M711-BS/
+5f4294d2000231000000019b,R.A.T.T. Works,M900,M900,hybrid,M,64,1828,3288,3288,0,12.3,900,1945,6463,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/RATT/M900/
+5f4294d2000231000000019e,Hypertek,4630CCRGM-M1000,M1000,hybrid,M,98,1405,4236,8907,4671,9.155,1000,,9155,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/4630CCRGM-M1000/
+5f4294d2000231000000019f,Ellis Mountain,M1000,M1000,reload,M,76,787,3511,5578,2067,7,1000,2425,7320,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Ellis/M1000/
+5f4294d200023100000001a1,Hypertek,4630CCRGMFX-M1010FX,M1010,hybrid,M,98,1405,4301,9000,4699,9.024,1010,,9114,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Hypertek/4630CCRGMFX-M1010FX/
+5f4294d200023100000001a4,AeroTech,M1297W,M1297,reload,M,75,665,2722,4637,1915,4.17,1297,2049,5417,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M1297W/
+5f4294d200023100000001a5,AeroTech,M1315W,M1315,reload,M,75,801,3499,5645,2146,5.4,1248,2362,6714,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M1315W/
+5f4294d200023100000001a6,Animal Motor Works,WT-75-6000,M1350,reload,M,75,785,2927,5403,2476,4.23,1350,1663,5711,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/WT-75-6000/
+5f4294d200023100000001a7,Cesaroni Technology,6251M1400-P,M1400,reload,M,75,757,2992,5302,2310,4.47,1398,2292,6251,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/6251M1400-P/
+5f4294d200023100000001a8,AeroTech,M1419W,M1419,reload,M,98,579,4077,6916,2839,7.1,1419,1591,7756,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M1419W/
+5f4294d200023100000001aa,AeroTech,M1550R,M1550,reload,M,75,801,3170,5645,2475,3,1550,2180,5600,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M1550R/
+5f4294d200023100000001ab,Contrail Rockets,M1575-BG,M1575,hybrid,M,98,1524,2210,10680,8470,4.2,1556,2965,6547,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/M1575-BG/
+5f4294d200023100000001ac,AeroTech,M1600R,M1600,reload,M,98,579,4026,6917,2891,4,1600,1917,7084,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M1600R/
+5f4294d200023100000001ae,Loki Research,M1882-LW,M1882,reload,M,76,787,3130,5534,2404,3,1882,2860,6303,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/M1882-LW/
+5f4294d200023100000001af,Animal Motor Works,GG-75-6000,M1850,reload,M,75,781,3375,4500,1125,3,1850,2269,5920,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/AMW/GG-75-6000/
+5f4294d200023100000001b1,AeroTech,M1939W,M1939,reload,M,98,732,5719,8988,3269,6.2,1939,2430,10480,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M1939W/
+5f4294d200023100000001b2,AeroTech,M2000R,M2000,reload,M,98,732,5368,8987,3619,4,2000,2327,9218,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M2000R/
+5f4294d200023100000001b5,Contrail Rockets,M2281-BF,M2281,hybrid,M,75,1524,1306,5579,4273,2.14,2552,6040,5482,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/M2281-BF/
+5f4294d200023100000001b6,AeroTech,M2400T,M2400,reload,M,98,597,3693,6451,2758,3.2,2400,3402,7717,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M2400T/
+5f4294d200023100000001b7,Animal Motor Works,GG-75-7600,M2500,reload,M,75,1039,4248,7552,3304,3.11,2501,2996,7784,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/GG-75-7600/
+5f4294d200023100000001b8,AeroTech,M2500T,M2500,reload,M,98,751,4711,8064,3353,3.85,2500,3711,9671,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M2500T/
+5f4294d200023100000001b9,Cesaroni Technology,7450M2505-P,M2505,reload,M,98,579,3339,6250,2911,3,2491,2953,7450,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/7450M2505-P/
+5f4294d200023100000001bc,Contrail Rockets,M2700-BS,M2700,hybrid,M,98,1524,1730,10430,8700,2.3,2645,5484,6034,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/M2700-BS/
+5f4294d200023100000001bd,Contrail Rockets,M2800-BG,M2800,hybrid,M,98,1524,2210,10700,8490,2.3,2570,4964,6060,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/M2800-BG/
+5f4294d200023100000001be,Animal Motor Works,ST-75-7600,M3000,reload,M,75,1039,3819,6720,2901,2.49,3000,4387,7367,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/AMW/ST-75-7600/
+5f4294d200023100000001bf,AeroTech,N2000W,N2000,reload,N,98,1046,7753,12280,4527,6.9,2000,3141,13350,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/N2000W/
+5f4294d200023100000001c0,Cesaroni Technology,13766N2500-P,N2500,reload,N,98,1010,6778,11670,4892,5.38,2562,3876,13770,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/13766N2500-P/
+5f4294d200023100000001c1,Animal Motor Works,BB-98-17500,N4000,reload,N,98,1213,7566,13670,6104,4.2,4000,,16460,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/BB-98-17500/
+5f4294d200023100000001c2,AeroTech,N4800T,N4800,reload,N,98,1201,9571,14780,5209,4.44,4800,6599,19360,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/AeroTech/N4800T/
+5f4294d200023100000001c3,Cesaroni Technology,29990O5100-P,O5100,reload,O,161,803,13250,23580,10330,5.86,5113,6562,29990,Canadian Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Cesaroni/29990O5100-P/
+5f4294d200023100000001c4,Contrail Rockets,O6300-BS,O6300,hybrid,O,152,1829,5216,28580,23364,4.29,6354,12730,27240,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/O6300-BS/
+5f4294d200023100000001c5,AeroTech,I1299N,I1299,reload,I,38,249,192,422,230,0.316,1335,1851,422.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I1299N/
+5f4294d200023100000001c6,AeroTech,K1499N,K1499,reload,K,75,260,604,1741,1137,0.88,1500,1720,1322,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K1499N/
+5f4294d200023100000001c7,AeroTech,I364FJ,I364,reload,I,38,335,396,678,282,1.52,373.8,487.3,570.1,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I364FJ/
+5f4294d200023100000001c8,AeroTech,I225FJ,I225,reload,I,38,240,264,486,222,1.59,230.5,276.6,367.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I225FJ/
+5f4294d200023100000001c9,AeroTech,I305FJ,I305,reload,I,38,288,330,581,251,1.44,313.5,418.2,452.1,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I305FJ/
+5f4294d200023100000001ca,AeroTech,K1999N,K1999,reload,K,98,289,1225,2989,1764,1.34,1887,2160,2540,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K1999N/
+5f4294d200023100000001cb,AeroTech,G339N,G339,reload,G,38,97,49,181,132,0.35,307.5,503.5,108.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/G339N/
+5f4294d200023100000001cc,AeroTech,J575FJ,J575,reload,J,38,478,576,914,338,1.34,594,839.5,798.1,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J575FJ/
+5f4294d200023100000001cd,AeroTech,M1850W,M1850,reload,M,75,923,4122,6032,1910,4.01,1910,4489,7659,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M1850W/
+5f4294d200023100000001ce,AeroTech,J1299N,J1299,reload,J,54,231,371.6,834,462.4,0.653,1292,1468,843.4,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J1299N/
+5f4294d200023100000001cf,AeroTech,J1799N,J1799,reload,J,54,330,591,1111,520,0.61,1963,2966,1215,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J1799N/
+5f4294d200023100000001d0,AeroTech,G71R,G71,reload,G,29,124,64,147,83,1.51,71,117,107,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AeroTech/G71R/
+5f4294d200023100000001d4,AeroTech,F27R/L,F27,SU,F,29,83,28.4,80,51.6,2.03,24.4,37.7,49.6,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F27R%2FL/
+5f4294d200023100000001d5,AeroTech,G69N,G69,reload,G,38,106,62.2,201,138.8,1.88,72.3,87.3,136.7,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/G69N/
+5f4294d200023100000001d6,AeroTech,J825R,J825,reload,J,38,478,500,875,375,1.15,892.9,1244,974.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J825R/
+5f4294d200023100000001d7,AeroTech,M650W,M650,reload,M,75,801,3351,5125,1774,9.13,656,1475,5964,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/M650W/
+5f4294d200023100000001d8,AeroTech,M750W,M750,reload,M,98,732,5540,8776,3236,12.65,744,1454,9325,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/M750W/
+5f4294d200023100000001d9,Animal Motor Works,SK-75-6000,L1400,reload,L,75,785,2829,5204,2375,3.41,1391,1963,4744,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/SK-75-6000/
+5f4294d200023100000001da,Animal Motor Works,WW-98-17500,N2800,reload,N,98,1213,7695,13810,6115,5.36,2764,3654,14800,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/WW-98-17500/
+5f4294d200023100000001db,Kosdon by AeroTech,I301W,I301,reload,I,38,370,310,725.5,415.5,1.84,302,433,554,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/KBA/I301W/
+5f4294d200023100000001dc,Kosdon by AeroTech,I550R,I550,reload,I,38,370,295,711.6,416.6,0.98,587,689,575,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/KBA/I550R/
+5f4294d200023100000001dd,Kosdon by AeroTech,K750W,K750,reload,K,54,727,1499,2636,1137,3.29,752,1188,2468,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/KBA/K750W/
+5f4294d200023100000001de,Kosdon by AeroTech,K1750R,K1750,reload,K,54,727,1441,2564,1123,1.38,1751,2070,2423,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/KBA/K1750R/
+5f4294d200023100000001df,Kosdon by AeroTech,M1450W,M1450,reload,M,75,1039,4150,7615,3465,5.46,1432,2134,7813,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/KBA/M1450W/
+5f4294d200023100000001e0,Kosdon by AeroTech,M2900R,M2900,reload,M,75,1039,4265,7195,2930,2.07,2558,2979,5290,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/KBA/M2900R/
+5f4294d200023100000001e1,Roadrunner Rocketry,F45,F45,SU,F,29,93,30,93,63,1.4,45,62,61,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Roadrunner/F45/
+5f4294d200023100000001e2,AeroTech,G53FJ,G53,reload,G,29,124,60,146,86,1.71,53.1,87.3,90.9,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/G53FJ/
+5f4294d200023100000001e3,AeroTech,H250G,H250,reload,H,29,238,116.3,256,139.7,0.9,250,,231,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H250G/
+5f4294d200023100000001e4,AeroTech,I245G,I245,reload,I,38,202,181.3,365,183.7,1.4,245,,351,Unknown,regular,http://www.thrustcurve.org/motors/AeroTech/I245G/
+5f4294d200023100000001e5,AeroTech,J500G,J500,reload,J,38,345,362.6,654,291.4,1.4,500,,723,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J500G/
+5f4294d200023100000001e6,AeroTech,K270W,K270,reload,K,54,579,1188,2100,912,7.87,249.8,438.4,1968,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K270W/
+5f4294d200023100000001e7,AeroTech,I115W,I115,reload,I,54,156,219,545,326,3.583,115,,412,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I115W/
+5f4294d200023100000001e8,AeroTech,I229T,I229,reload,I,54,156,196,514,318,1.777,229,,407,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I229T/
+5f4294d200023100000001e9,AeroTech,I215R,I215,reload,I,54,156,208,527,319,1.856,215,,399,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I215R/
+5f4294d200023100000001ea,AeroTech,I599N,I599,reload,I,54,156,195,512,317,0.6,667.8,763.5,404.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I599N/
+5f4294d200023100000001eb,AeroTech,I117FJ,I117,reload,I,54,156,243,566,323,3.1,117,,361,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I117FJ/
+5f4294d200023100000001ec,AeroTech,J250FJ,J250,reload,J,54,241,487,907,420,2.9,250,,731,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J250FJ/
+5f4294d200023100000001ee,AeroTech,K513FJ,K513,reload,K,54,410,974,1647,673,2.79,556.8,658.3,1496,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K513FJ/
+5f4294d200023100000001ef,AeroTech,K828FJ,K828,reload,K,54,579,1373,2223,850,2.5,828,,2120,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K828FJ/
+5f4294d200023100000001f0,Gorilla Rocket Motors,K763GT,K763,reload,K,54,491,975,1792,817,2.27,763.6,894.7,1740,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/K763GT/
+5f4294d200023100000001f1,Gorilla Rocket Motors,K555GT,K555,reload,K,54,401,780,1577,797,2.51,556,665.5,1397,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/K555GT/
+5f4294d200023100000001f2,Gorilla Rocket Motors,J465GT,J465,reload,J,54,326,566,1182,616,2.24,467,662.7,1023,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/J465GT/
+5f4294d200023100000001f3,Gorilla Rocket Motors,K222WC,K222,reload,K,54,402,800,1597,797,5.938,221.6,444.4,1314,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/K222WC/
+5f4294d200023100000001f4,Gorilla Rocket Motors,J167WC,J167,reload,J,54,326,600,1216,616,5.68,167.3,366.5,950,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/J167WC/
+5f4294d200023100000001f5,Gorilla Rocket Motors,J450BL,J450,reload,J,54,402,658,1455,797,2.57,442.5,601.8,1121,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/J450BL/
+5f4294d200023100000001f6,Gorilla Rocket Motors,J365BL,J365,reload,J,54,326,498,1204,706,2.38,364.9,498.7,852.5,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/J365BL/
+5f4294d200023100000001f7,Gorilla Rocket Motors,K327WC,K327,reload,K,54,491,1000,1817,817,5.18,326.5,684.5,1616,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/K327WC/
+5f4294d200023100000001f8,Gorilla Rocket Motors,K533BL,K533,reload,K,54,491,900,1717,817,2.66,533.4,699.5,1420,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/K533BL/
+5f4294d200023100000001f9,AeroTech,E11J,E11,reload,E,24,70,25,62.4,37.4,2.83,11.57,19.85,32.74,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/E11J/
+5f4294d200023100000001fa,AeroTech,I600R,I600,reload,I,38,345.4,324,602,278,1.09,612,811.7,597.3,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I600R/
+5f4294d200023100000001fb,Cesaroni Technology,634I540-16A,I540,reload,I,38,367,309,598.2,289.2,1.18,540,,634.6,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/634I540-16A/
+5f4294d200023100000001fc,Cesaroni Technology,4842L610-P,L610,reload,L,98,394,2415,4975,2560,8.13,613,930,4842,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/4842L610-P/
+5f4294d200023100000001fd,Cesaroni Technology,10133M795-P,M795,reload,M,98,702,4892,8492,3600,12.76,794,794,10130,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/10133M795-P/
+5f4294d200023100000001fe,Cesaroni Technology,7441M1060-P,M1060,reload,M,98,548,3622,6673,3051,7.23,1057,1495,7441,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/7441M1060-P/
+5f4294d200023100000001ff,Cesaroni Technology,9955M1450-P,M1450,reload,M,98,702,4830,8578,3748,6.87,1456,2416,9955,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/9955M1450-P/
+5f4294d20002310000000200,Cesaroni Technology,14005N1100-P,N1100,reload,N,98,1046,6790,11590,4800,12.49,1120,1120,14010,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/14005N1100-P/
+5f4294d20002310000000206,Loki Research,J175-LW,J175,reload,J,54,330,654,1250,596,5.3,215,478,1146,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/J175-LW/
+5f4294d20002310000000207,Loki Research,J820-LW,J820,reload,J,54,330,643,1210,567,1.3,840,1281,1108,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/J820-LW/
+5f4294d20002310000000208,Contrail Rockets,K555-BG,K555,hybrid,K,54,1220,450,2038,1588,3.04,554.5,1200,1686,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/K555-BG/
+5f4294d20002310000000209,Contrail Rockets,K543-BS,K543,hybrid,K,76,813,500,3606,3106,3.6,586,2129,2096,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/K543-BS/
+5f4294d2000231000000020a,Contrail Rockets,K888-BM,K888,hybrid,K,76,1016,625,4173,3548,2.67,896,3025,2400,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/K888-BM/
+5f4294d2000231000000020b,Contrail Rockets,L1428-SF,L1428,hybrid,L,76,1753,1150,5738,4588,3.1,1531,3064,4733,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/L1428-SF/
+5f4294d2000231000000020c,Contrail Rockets,M1491-BM,M1491,hybrid,M,76,1372,664,4876,4212,3.35,1693,5706,5676,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/M1491-BM/
+5f4294d2000231000000020d,Contrail Rockets,H248-PVC,H248,hybrid,H,38,719,184,793.8,609.8,1.06,245,746,261.5,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Contrail/H248-PVC/
+5f4294d2000231000000020e,Apogee Components,F10,F10,SU,F,29,92,40,82.5,42.5,7.02,10.58,22.69,74.26,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Apogee/F10/
+5f4294d2000231000000020f,Apogee Components,E6,E6,SU,E,24,77,22,46,24,5.84,6.47,16.56,37.8,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Apogee/E6/
+5f4294d20002310000000210,Quest Aerospace,D5-P,D5,SU,D,20,88,25,38,13,3.98,4.93,11.49,19.61,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Quest/D5-P/
+5f4294d20002310000000211,AeroTech,K805G,K805,reload,K,54,401,871.1,1543,671.9,2.2,805,,1762,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K805G/
+5f4294d20002310000000212,AeroTech,M2030G-P,M2030,reload,M,75,653,2663,4906,2243,2.6,2030,,5485,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/AeroTech/M2030G-P/
+5f4294d20002310000000213,AeroTech,M2100G,M2100,reload,M,98,598,3948,6918,2970,3.7,2100,,7802,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M2100G/
+5f4294d20002310000000214,AeroTech,G76G,G76,reload,G,29,124,60,147,87,1.5,76,196,118,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/G76G/
+5f4294d20002310000000215,Cesaroni Technology,40960O8000-P,O8000,reload,O,161,957,18610,32670,14060,5.1,8035,8605,40960,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/40960O8000-P/
+5f4294d20002310000000216,Cesaroni Technology,30600O5800-P,O5800,reload,O,161,754,13950,26370,12420,5.23,5787,6339,30610,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/30600O5800-P/
+5f4294d20002310000000217,Cesaroni Technology,141G115-13A,G115,reload,G,38,127,61.8,195,133.2,1.24,113.5,134.4,140.6,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/141G115-13A/
+5f4294d20002310000000218,Cesaroni Technology,261H120-14A,H120,reload,H,38,186,136,295,159,2.15,121.4,149.4,260.7,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/261H120-14A/
+5f4294d20002310000000219,Cesaroni Technology,273H225-14A,H225,reload,H,38,186,123.6,193,69.4,1.21,226.3,254.1,273.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/273H225-14A/
+5f4294d2000231000000021a,Cesaroni Technology,408I345-15A,I345,reload,I,38,245,185.4,395,209.6,1.18,345.1,402.6,407.6,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/408I345-15A/
+5f4294d2000231000000021b,Cesaroni Technology,517I255-16A,I255,reload,I,38,303,273.2,516,242.8,2.04,253,313.9,517.3,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/517I255-16A/
+5f4294d2000231000000021c,Cesaroni Technology,540I470-15A,I470,reload,I,38,303,247.2,495,247.8,1.14,472.2,555.2,540.1,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/540I470-15A/
+5f4294d2000231000000021d,Cesaroni Technology,649J335-15A,J335,reload,J,38,367,341.5,627,285.5,1.93,335.5,410.6,649.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/649J335-15A/
+5f4294d2000231000000021e,Cesaroni Technology,774J410-16A,J410,reload,J,38,421,409.8,735,325.2,1.89,408.9,512.1,773.8,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/774J410-16A/
+5f4294d2000231000000021f,Sky Ripper Systems,J348B,J348,hybrid,J,54,609,91,1224,1133,2.2,324,1553,716,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/SkyR/J348B/
+5f4294d20002310000000220,Sky Ripper Systems,J263G,J263,hybrid,J,54,749,89,1338,1249,3.5,323,2354,1248,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/SkyR/J263G/
+5f4294d20002310000000221,Sky Ripper Systems,J337B,J337,hybrid,J,54,749,91,1338,1247,3,347,1876,1073,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/SkyR/J337B/
+5f4294d20002310000000222,Sky Ripper Systems,J261G,J261,hybrid,J,54,749,91,1338,1247,4.9,262,2354,1248,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/SkyR/J261G/
+5f4294d20002310000000223,Sky Ripper Systems,K347B,K347,hybrid,K,54,911,91,1542,1451,3.57,388,1901,1529,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/SkyR/K347B/
+5f4294d20002310000000224,Sky Ripper Systems,K257G,K257,hybrid,K,54,914,90,1541,1451,6.1,282,2461,1733,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/SkyR/K257G/
+5f4294d20002310000000225,Cesaroni Technology,806J240-16A,J240,reload,J,54,236,446,875,429,3.35,240.8,299.4,806,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/806J240-16A/
+5f4294d20002310000000226,Cesaroni Technology,1190J355-17A,J355,reload,J,54,329,669,1175,506,3.37,353.3,434.3,1190,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1190J355-17A/
+5f4294d20002310000000227,Cesaroni Technology,1596K500-18A,K500,reload,K,54,404,892,1476,584,3.2,498.2,607.9,1596,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1596K500-18A/
+5f4294d20002310000000228,Cesaroni Technology,1994K635-17A,K635,reload,K,54,488,1115,1768,653,3.13,637.3,778.7,1994,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1994K635-17A/
+5f4294d20002310000000229,Cesaroni Technology,2352K750-18A,K750,reload,K,54,572,1321,2057,736,3.14,749.8,946.3,2353,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2352K750-18A/
+5f4294d2000231000000022a,Cesaroni Technology,2788L1030-P,L1030,reload,L,54,649,1516,2338,822,2.7,1031,1223,2788,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2788L1030-P/
+5f4294d2000231000000022b,Cesaroni Technology,2440K1620-P,K1620,reload,K,98,240,1193,3077,1884,1.51,1620,1851,2440,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2440K1620-P/
+5f4294d2000231000000022c,Cesaroni Technology,4807L3150-P,L3150,reload,L,98,394,2386,4731,2345,1.53,3137,3670,4808,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/4807L3150-P/
+5f4294d2000231000000022d,Cesaroni Technology,7312M4770-P,M4770,reload,M,98,548,3579,6503,2924,1.53,4770,6053,7312,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/7312M4770-P/
+5f4294d2000231000000022e,Cesaroni Technology,9876M1890-P,M1890,reload,M,98,702,5280,8823,3543,5.25,1889,2402,9876,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/9876M1890-P/
+5f4294d2000231000000022f,AeroTech,F35W,F35,reload,F,24,95,30,85,55,1.63,34.9,55.2,57.1,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F35W/
+5f4294d20002310000000230,AeroTech,G78G/L,G78,SU,G,29,124,59.7,125,65.3,1.38,79.9,101.9,109.9,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/G78G%2FL/
+5f4294d20002310000000231,Cesaroni Technology,1092J1520-17A,J1520,reload,J,54,329,537,1026,489,0.71,1520,1687,1093,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1092J1520-17A/
+5f4294d20002310000000232,Cesaroni Technology,1408K2045-17A,K2045,reload,K,54,404,716,1290,574,0.69,2045,2231,1408,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1408K2045-17A/
+5f4294d20002310000000233,Cesaroni Technology,747J1055-17A,J1055,reload,J,54,236,358,772,414,0.7,1057,1162,746.6,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/747J1055-17A/
+5f4294d20002310000000234,Loki Research,G80-LW,G80,reload,G,38,127,60,255,195,1.52,80.46,129.4,122.5,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/G80-LW/
+5f4294d20002310000000235,Cesaroni Technology,127G46-11A,G46,reload,G,38,127,62.5,197,134.5,2.76,46.2,112.7,127.3,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/127G46-11A/
+5f4294d20002310000000236,Cesaroni Technology,266H125-12A,H125,reload,H,38,186,125,293,168,2.15,125.1,152.9,285.6,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/266H125-12A/
+5f4294d20002310000000237,Cesaroni Technology,2398K590-15A,K590,reload,K,54,572,1169,1994,825,4.059,590.5,1498,2398,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2398K590-15A/
+5f4294d20002310000000238,Cesaroni Technology,14200N3180-P,N3180,reload,N,98,1010,7460,12200,4740,4.47,3179,3770,14200,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/14200N3180-P/
+5f4294d20002310000000239,Cesaroni Technology,232H123-14A,H123,reload,H,38,186,123,297,174,1.9,122.5,153.3,232.4,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/232H123-14A/
+5f4294d2000231000000023a,Loki Research,J712-LB,J712,reload,J,38,406,372,752,380,1.17,641,1278,751.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/J712-LB/
+5f4294d2000231000000023b,Loki Research,L1482-LB,L1482,reload,L,76,497,1839,3538,1699,2.56,1511,1813,3882,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/L1482-LB/
+5f4294d2000231000000023c,Loki Research,H90-LR,H90,reload,H,38,117,120,335,215,2.56,89.28,157.6,234.4,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/H90-LR/
+5f4294d2000231000000023d,Loki Research,I210-LR,I210,reload,I,38,292,240,540,300,2.08,234.6,422.8,489.8,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/I210-LR/
+5f4294d2000231000000023e,Loki Research,J320-LR,J320,reload,J,38,406,372,752,380,2.15,335,550.9,720.9,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Loki/J320-LR/
+5f4294d2000231000000023f,Loki Research,H160-LB,H160,reload,H,38,117,120,335,215,1.53,169.2,377.2,260.1,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/H160-LB/
+5f4294d20002310000000240,Loki Research,I430-LB,I430,reload,I,38,292,240,540,300,1.21,437,639.5,532.5,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/I430-LB/
+5f4294d20002310000000241,Roadrunner Rocketry,E25,E25,SU,E,29,76,20.6,78,57.4,1.5,25,40,39,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Roadrunner/E25/
+5f4294d20002310000000242,Kosdon by AeroTech,M3500R,M3500,reload,M,75,1039,4341,7173,2832,2.11,3469,4076,7310,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/KBA/M3500R/
+5f4294d20002310000000243,Kosdon by AeroTech,J740G,J740,reload,J,38,370,308,724,416,0.9,815,956,682,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/KBA/J740G/
+5f4294d20002310000000244,Kosdon by AeroTech,L2300G,L2300,reload,L,54,728,1310,2630,1320,1.25,2435,2943,2756,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/KBA/L2300G/
+5f4294d20002310000000245,AeroTech,G79W/L,G79,SU,G,29,124,65,124,59,1.5,72.6,93.9,108.3,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/G79W%2FL/
+5f4294d20002310000000246,AeroTech,G77R/L,G77,SU,G,29,124,64,122.5,58.5,1.28,80.12,100.5,102.9,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/G77R%2FL/
+5f4294d20002310000000247,AeroTech,G142,G142,SU,G,29,113,44,98,54,0.62,135.9,173.9,84.3,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AeroTech/G142/
+5f4294d20002310000000248,AeroTech,M1800FJ,M1800,reload,M,98,751,5599,9162,3563,4.5,1833,3956,8208,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M1800FJ/
+5f4294d20002310000000249,Animal Motor Works,K500SK,K500,reload,K,75,368,1124,2713,1589,3.95,459.1,841.3,1812,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/K500SK/
+5f4294d2000231000000024a,AeroTech,J401FJ,J401,reload,J,54,325,511,912,401,2.8,408.9,480,1115,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J401FJ/
+5f4294d2000231000000024b,AeroTech,L2200G,L2200,reload,L,75,681,2518,4783,2265,2.32,2200,,5104,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L2200G/
+5f4294d2000231000000024c,AeroTech,M1500G,M1500,reload,M,75,681,2631,4896,2265,3.46,1509,,5220,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M1500G/
+5f4294d2000231000000024d,AeroTech,L339N,L339,reload,L,98,302,1796,3210,1414,8.82,316.5,445.5,3043,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L339N/
+5f4294d2000231000000024e,AeroTech,K1050W,K1050,reload,K,54,627,1265,2203,938,2.14,1133,2172,2426,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K1050W/
+5f4294d2000231000000024f,Loki Research,M2550-LB,M2550,reload,M,76,785,3130,5530,2400,2.5,2550,,6502,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/M2550-LB/
+5f4294d20002310000000250,Loki Research,H100-SF,H100,reload,H,38,177,120,335,215,2,100,,200,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/H100-SF/
+5f4294d20002310000000251,AeroTech,F32T,F32,SU,F,24,95,31,64,33,1.66,34.1,61.3,56.9,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F32T/
+5f4294d20002310000000252,Kosdon by AeroTech,G82W,G82,reload,G,29,206,90,231,141,1.78,79.9,103.7,142.7,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/KBA/G82W/
+5f4294d20002310000000253,Kosdon by AeroTech,G135R,G135,reload,G,29,206,80,226,146,1.03,137,158.8,143,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/KBA/G135R/
+5f4294d20002310000000254,Kosdon by AeroTech,H130W,H130,reload,H,29,291,140,709,569,1.85,133,223.2,246.3,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/KBA/H130W/
+5f4294d20002310000000255,Kosdon by AeroTech,H225R,H225,reload,H,29,291,133,316,183,1.08,221.8,281,241.2,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/KBA/H225R/
+5f4294d20002310000000256,Kosdon by AeroTech,J520F,J520,reload,J,38,368,327,722,395,1.22,525.5,683.6,645.9,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/KBA/J520F/
+5f4294d20002310000000257,Kosdon by AeroTech,K700F,K700,reload,K,54,406,734,1503,769,1.84,776.1,909,1434,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/KBA/K700F/
+5f4294d20002310000000258,AeroTech,L1390G,L1390,reload,L,75,530,1973,3879,1906,2.63,1390,,3949,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L1390G/
+5f4294d20002310000000259,Loki Research,J396-SF,J396,reload,J,38,406,372,752,380,1.65,396,,650,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/J396-SF/
+5f4294d2000231000000025a,Cesaroni Technology,128G185-12A,G185,reload,G,38,127,62.1,188.4,126.3,0.69,183.3,212.2,128,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/128G185-12A/
+5f4294d2000231000000025b,Cesaroni Technology,255H400-13A,H400,reload,H,38,186,122.4,283.6,161.2,0.64,396,448,255,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/255H400-13A/
+5f4294d2000231000000025c,Cesaroni Technology,396I195-16A,I195,reload,I,38,245,204.9,417,212.1,2.02,196,241.5,369.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/396I195-16A/
+5f4294d2000231000000025d,Cesaroni Technology,370I566-15A,I566,reload,I,38,245,183.5,384.2,200.7,0.65,566,640.9,370,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/370I566-15A/
+5f4294d2000231000000025e,Cesaroni Technology,419I800-15A,I800,reload,I,38,303,221,457,236,0.52,805.3,932.5,419.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/419I800-15A/
+5f4294d2000231000000025f,Cesaroni Technology,2412K1085-P,K1085,reload,K,75,350,1199,2430,1231,2.12,1113,1204,2412,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2412K1085-P/
+5f4294d20002310000000260,Cesaroni Technology,2014K1200-16A,K1200,reload,K,54,404,960,1632,672,1.69,1194,1364,2014,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2014K1200-16A/
+5f4294d20002310000000261,Cesaroni Technology,2372K1440-17A,K1440,reload,K,54,572,1129,1893,764,1.65,1437,1829,2372,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2372K1440-17A/
+5f4294d20002310000000262,Cesaroni Technology,3660L1720-P,L1720,reload,L,75,486,1755,3341,1586,2,1771,1946,3660,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/3660L1720-P/
+5f4294d20002310000000263,Cesaroni Technology,4864L2375-P,L2375,reload,L,75,621,2322,4161,1839,1.9,2451,2798,4864,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/4864L2375-P/
+5f4294d20002310000000264,Animal Motor Works,J230SK-P,J230,reload,J,54,326,525.7,1169,643.3,4.08,231.8,276.7,945.9,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AMW/J230SK-P/
+5f4294d20002310000000265,Animal Motor Works,1099J325-P,J325,reload,J,54,326,537,1230,693,3.37,326.1,540.3,1099,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1099J325-P/
+5f4294d20002310000000266,Animal Motor Works,1079J395-P,J395,reload,J,54,326,573,1268,695,2.74,392.5,470.2,1079,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1079J395-P/
+5f4294d20002310000000267,Animal Motor Works,977J400-P,J400,reload,J,54,326,723,1382,659,2.42,403.6,499.4,976.9,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/977J400-P/
+5f4294d20002310000000268,Animal Motor Works,1025J475-P,J475,reload,J,54,326,723,1410,687,2.15,476,597.7,1025,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1025J475-P/
+5f4294d20002310000000269,Animal Motor Works,1196J745-P,J745,reload,J,54,326,549,1220,671,1.61,742.8,864.2,1196,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1196J745-P/
+5f4294d2000231000000026a,Animal Motor Works,932J1365-P,J1365,reload,J,54,326,444,1119,675,0.68,1365,1568,932.4,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/932J1365-P/
+5f4294d2000231000000026b,Animal Motor Works,1483K455-P,K455,reload,K,54,403,716,1504,788,3.24,457.1,787.1,1483,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1483K455-P/
+5f4294d2000231000000026c,Animal Motor Works,1422K535-P,K535,reload,K,54,403,764,1559,795,2.71,532.6,633.6,1442,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1422K535-P/
+5f4294d2000231000000026d,Animal Motor Works,1379K665-P,K665,reload,K,54,403,964,1737,773,2.06,664.1,830.1,1379,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1379K665-P/
+5f4294d2000231000000026e,Animal Motor Works,1806K670-P,K670,reload,K,54,491,955,1885,930,2.68,672.4,820.7,1806,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1806K670-P/
+5f4294d2000231000000026f,Animal Motor Works,1660K700-P,K700,reload,K,54,491,1205,2088,883,2.37,700.1,867.1,1660,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1660K700-P/
+5f4294d20002310000000270,Animal Motor Works,1725K855-P,K855,reload,K,54,491,1205,2121,916,2.02,854.1,1035,1725,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1725K855-P/
+5f4294d20002310000000271,Animal Motor Works,1176K1720-P,K1720,reload,K,54,403,592,1351,759,0.68,1722,2007,1176,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1176K1720-P/
+5f4294d20002310000000272,Animal Motor Works,2665L985-P,L985,reload,L,54,728,1295,2572,1277,2.7,986.2,1541,2665,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/2665L985-P/
+5f4294d20002310000000273,Gorilla Rocket Motors,H225BL,H225,reload,H,38,249,173,466,293,1.2,225,240.3,226,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/H225BL/
+5f4294d20002310000000274,Gorilla Rocket Motors,I223GT,I223,reload,I,38,249,181,466,285,1.4,235,240.3,327.9,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/I223GT/
+5f4294d20002310000000275,Gorilla Rocket Motors,H186RT,H186,reload,H,38,249,178,472,294,1.69,186,220.3,312.1,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/H186RT/
+5f4294d20002310000000276,Gorilla Rocket Motors,I389GT,I389,reload,I,38,370,303,693,390,1.42,389,454.9,553.1,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/I389GT/
+5f4294d20002310000000277,Gorilla Rocket Motors,I324RT,I324,reload,I,38,370,299,688,389,1.65,324,369.2,526.5,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/I324RT/
+5f4294d20002310000000278,Gorilla Rocket Motors,J395RT,J395,reload,J,54,326,524,1160,636,2.59,395,460.2,1026,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/J395RT/
+5f4294d20002310000000279,Gorilla Rocket Motors,K520RT,K520,reload,K,54,401,698,1442,744,2.61,520,593.1,1356,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/K520RT/
+5f4294d2000231000000027a,Gorilla Rocket Motors,K700RT,K700,reload,K,54,492,856,1716,860,2.41,700,788.2,1691,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/K700RT/
+5f4294d2000231000000027b,Gorilla Rocket Motors,K1185GT,K1185,reload,K,54,728,1314,2541,1227,2.1,1185,1380,2460,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/K1185GT/
+5f4294d2000231000000027c,Gorilla Rocket Motors,L985GT,L985,reload,L,75,498,1875,3632,1757,3.6,985,1202,3580,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/L985GT/
+5f4294d2000231000000027d,Gorilla Rocket Motors,L789RT,L789,reload,L,75,497,1796,3378,1582,4.17,789,996.3,3252,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/L789RT/
+5f4294d2000231000000027e,AeroTech,N1000W,N1000,reload,N,98,1046,8293,12770,4477,13.05,1079,2262,14130,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/N1000W/
+5f4294d20002310000000280,Gorilla Rocket Motors,M1665WC,M1665,reload,M,75,787,2950,5620,2670,3.42,1666,2299,5705,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/M1665WC/
+5f4294d20002310000000281,Gorilla Rocket Motors,M1355RT,M1355,reload,M,75,787,2831,5501,2670,3.82,1354,1981,5165,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/M1355RT/
+5f4294d20002310000000282,Gorilla Rocket Motors,L1065BL,L1065,reload,L,75,787,2693,5363,2670,3.95,1065,1932,4210,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/L1065BL/
+5f4294d20002310000000284,Cesaroni Technology,338I180-14A,I180,reload,I,38,243,200,394,194,1.873,180.9,213,338.4,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/338I180-14A/
+5f4294d20002310000000285,Cesaroni Technology,434I223-14A,I223,reload,I,38,302,266,494,228,1.946,223.4,259.6,434.1,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/434I223-14A/
+5f4294d20002310000000286,Animal Motor Works,543I297-15A,I297,reload,I,38,360,329,591,262,1.813,296.7,375.9,542.8,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AMW/543I297-15A/
+5f4294d20002310000000287,Cesaroni Technology,660J381-15A,J381,reload,J,38,419,396,688,292,1.63,380.6,503.1,659.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/660J381-15A/
+5f4294d20002310000000288,Animal Motor Works,1109J440-P,J440,reload,J,54,326,528.4,1229,700.6,2.48,441.7,662.1,1109,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1109J440-P/
+5f4294d20002310000000289,Animal Motor Works,1233J475-P,J475,reload,J,54,403,704.5,1493,788.5,2.6,475.4,627.5,1233,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1233J475-P/
+5f4294d2000231000000028a,Animal Motor Works,1791K710-P,K710,reload,K,54,491,880.7,1812,931.3,2.51,712.2,766.8,1791,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1791K710-P/
+5f4294d2000231000000028b,Animal Motor Works,2551K1130-P,K1130,reload,K,54,728,1334,2574,1240,2.27,1128,1549,2551,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/2551K1130-P/
+5f4294d2000231000000028c,Cesaroni Technology,37148O4900-P,O4900,reload,O,161,957,17700,32650,14950,7.6,4891,5587,37150,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/37148O4900-P/
+5f4294d2000231000000028d,Cesaroni Technology,51F36-14A,F36,reload,F,29,98,25.6,101,75.4,1.42,36.4,46.3,51.5,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/51F36-14A/
+5f4294d2000231000000028e,Cesaroni Technology,107G83-14A,G83,reload,G,29,142,51.1,145,93.9,1.29,83.1,99,107.4,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/107G83-14A/
+5f4294d2000231000000028f,Cesaroni Technology,163H133-14A,H133,reload,H,29,187,76.7,190,113.3,1.23,133.1,191.1,163.3,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/163H133-14A/
+5f4294d20002310000000290,Cesaroni Technology,217H170-14A,H170,reload,H,29,231,102.3,232,129.7,1.27,171.3,243.8,217.1,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/217H170-14A/
+5f4294d20002310000000291,Cesaroni Technology,261H200-14A,H200,reload,H,29,276,127.9,274,146.1,1.29,201.7,303.2,260.8,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/261H200-14A/
+5f4294d20002310000000292,Cesaroni Technology,315H255-14A,H255,reload,H,29,320,153.4,318,164.6,1.24,254.2,411.1,315.4,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/315H255-14A/
+5f4294d20002310000000293,Cesaroni Technology,2383K820-17A,K820,reload,K,54,572,1164,1982,818,2.9,821.6,1471,2383,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2383K820-17A/
+5f4294d20002310000000294,Cesaroni Technology,2771L990-P,L990,reload,L,54,649,1369,2236,867,2.8,991,1703,2771,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2771L990-P/
+5f4294d20002310000000295,Cesaroni Technology,4895L1395-P,L1395,reload,L,75,621,2365,4323,1958,3.51,1396,1780,4895,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/4895L1395-P/
+5f4294d20002310000000296,Cesaroni Technology,6026M1670-P,M1670,reload,M,75,757,2130,5231,3101,3.63,1668,2232,6042,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/6026M1670-P/
+5f4294d20002310000000297,Cesaroni Technology,159G118-15A,G118,reload,G,29,187,76.7,188,111.3,1.35,117.8,157.3,159.1,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/159G118-15A/
+5f4294d20002310000000298,Cesaroni Technology,108G57-12A,G57,reload,G,29,142,51.4,146,94.6,1.89,57.2,85.4,107.8,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/108G57-12A/
+5f4294d20002310000000299,Cesaroni Technology,164H90-12A,H90,reload,H,29,187,77.1,163,85.9,1.82,90.3,154.1,164.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/164H90-12A/
+5f4294d2000231000000029a,Cesaroni Technology,216H118-12A,H118,reload,H,29,231,102.8,232,129.2,1.83,118.4,191.3,216.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/216H118-12A/
+5f4294d2000231000000029b,Cesaroni Technology,268H140-11A,H140,reload,H,29,276,128.5,277,148.5,1.89,141.8,247.8,268,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/268H140-11A/
+5f4294d2000231000000029c,Cesaroni Technology,312H160-12A,H160,reload,H,29,320,154.2,319,164.8,1.93,161.5,334.8,311.7,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/312H160-12A/
+5f4294d2000231000000029d,Cesaroni Technology,1008J420-15A,J420,reload,J,38,500,479.4,874,394.6,2.4,419.9,783.1,1008,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1008J420-15A/
+5f4294d2000231000000029e,Cesaroni Technology,348I204-13A,I204,reload,I,29,320,185.4,349,163.6,1.7,204.2,356.8,347.7,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/348I204-13A/
+5f4294d2000231000000029f,Cesaroni Technology,1115J530-15A,J530,reload,J,38,500,576.5,977,400.5,2.1,531.2,828.8,1116,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1115J530-15A/
+5f4294d200023100000002a0,Cesaroni Technology,2653L585-P,L585,reload,L,75,350,1450,2784,1334,4.55,583.8,679.8,2653,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2653L585-P/
+5f4294d200023100000002a1,Cesaroni Technology,6819M1540-P,M1540,reload,M,75,757,3624,5906,2282,4.44,1537,2329,6819,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/6819M1540-P/
+5f4294d200023100000002a2,Cesaroni Technology,3618L995-P,L995,reload,L,75,486,1913,3591,1678,3.63,996.5,1405,3618,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/3618L995-P/
+5f4294d200023100000002a3,Cesaroni Technology,6128M1810-P,M1810,reload,M,75,757,3196,5416,2220,3.39,1811,2159,6132,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/6128M1810-P/
+5f4294d200023100000002a4,Animal Motor Works,1531K610-P,K610,reload,K,54,491,861,1765,904,2.5,612.1,730.6,1531,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1531K610-P/
+5f4294d200023100000002a5,Cesaroni Technology,138G106-14A,G106,reload,G,29,187,75,187,112,1.31,106,128.7,138.3,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/138G106-14A/
+5f4294d200023100000002a6,Cesaroni Technology,176H123-12A,H123,reload,H,29,231,100,228,128,1.44,123,149.8,176.5,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/176H123-12A/
+5f4294d200023100000002a7,Cesaroni Technology,220H160-14A,H160,reload,H,29,276,125,272,147,1.4,159,191.9,220.5,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/220H160-14A/
+5f4294d200023100000002a8,Cesaroni Technology,258H180-14A,H180,reload,H,29,320,150,314,164,1.44,179.6,266.1,258,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/258H180-14A/
+5f4294d200023100000002a9,Cesaroni Technology,1364K454-19A,K454,reload,K,54,404,769.2,1391,621.8,3,454.1,620,1364,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1364K454-19A/
+5f4294d200023100000002aa,Cesaroni Technology,1654K515-16A,K515,reload,K,54,500,961.5,1654,692.5,3.22,513.4,718.5,1654,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1654K515-16A/
+5f4294d200023100000002ab,Alpha Hybrids,I250,I250,hybrid,I,54,711,353.8,1854,1500.2,2.32,231,375,540,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Alpha/I250/
+5f4294d200023100000002ac,Loki Research,I316-SF,I316,reload,I,38,292,240,540,300,1.5,316,,408.6,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/I316-SF/
+5f4294d200023100000002ad,Loki Research,M1200-SF,M1200,reload,M,76,785,2968,5368,2400,4.485,1242,1550,5123,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/M1200-SF/
+5f4294d200023100000002ae,Loki Research,L780-SF,L780,reload,L,76,498,1800,3500,1700,3.83,783.3,995,3006,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/L780-SF/
+5f4294d200023100000002af,Loki Research,K830-SF,K830,reload,K,54,726,1400,2400,1000,2.73,835,1174,2287,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/K830-SF/
+5f4294d200023100000002b0,Loki Research,K690-SF,K690,reload,K,54,498,1400,2400,1000,2.35,687,910,1616,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/K690-SF/
+5f4294d200023100000002b1,Loki Research,J350-SF,J350,reload,J,54,327,590,1260,670,2.67,350,448,931,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/J350-SF/
+5f4294d200023100000002b2,Loki Research,J650-SF,J650,reload,J,38,625,573,1143,570,1.45,648,974,942,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/J650-SF/
+5f4294d200023100000002b3,Gorilla Rocket Motors,J485WC,J485,reload,J,54,326,575,1190,615,2.19,484,600,1060,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/J485WC/
+5f4294d200023100000002b4,Gorilla Rocket Motors,K630WC,K630,reload,K,54,402,765,1560,795,2.24,631,827,1415,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/K630WC/
+5f4294d200023100000002b5,Gorilla Rocket Motors,K805WC,K805,reload,K,54,491,950,1775,825,2.19,805.6,1103,1765,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/K805WC/
+5f4294d200023100000002b6,Cesaroni Technology,2010K675-18A,K675,reload,K,54,572,1141,1940,799,2.98,673.8,991.6,2010,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2010K675-18A/
+5f4294d200023100000002b7,Cesaroni Technology,2304K815-P,K815,reload,K,54,649,1342,2197,855,2.83,814.9,1247,2304,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2304K815-P/
+5f4294d200023100000002b8,Cesaroni Technology,41F36-11A,F36,reload,F,29,98,69,104,35,1.07,38.5,72.7,41.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/41F36-11A/
+5f4294d200023100000002b9,Cesaroni Technology,84G88-11A,G88,reload,G,29,142,59,152,93,0.96,87.7,123.6,84.3,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/84G88-11A/
+5f4294d200023100000002ba,Cesaroni Technology,125G131-14A,G131,reload,G,29,187,88.6,200,111.4,0.96,130.8,182.6,125.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/125G131-14A/
+5f4294d200023100000002bb,Cesaroni Technology,166H175-14A,H175,reload,H,29,231,118.1,247,128.9,0.95,175.1,221.6,166,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/166H175-14A/
+5f4294d200023100000002bc,Cesaroni Technology,206H237-13A,H237,reload,H,29,276,147.6,294,146.4,0.88,237.2,295.9,206.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/206H237-13A/
+5f4294d200023100000002bd,Cesaroni Technology,253H295-13A,H295,reload,H,29,320,177.1,342,164.9,0.85,296,359.5,252.7,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/253H295-13A/
+5f4294d200023100000002be,Cesaroni Technology,4025L1355-P,L1355,reload,L,75,621,3012,4962,1950,2.97,1356,1792,4026,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/4025L1355-P/
+5f4294d200023100000002bf,Cesaroni Technology,5069L1685-P,L1685,reload,L,75,757,3773,6051,2278,3.01,1686,2570,5069,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/5069L1685-P/
+5f4294d200023100000002c0,Cesaroni Technology,475I445-16A,I445,reload,I,54,143,212.7,575,362.3,1.07,442.7,526.2,474.9,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/475I445-16A/
+5f4294d200023100000002c1,Cesaroni Technology,57F59-12A,F59,reload,F,29,98,26.1,99,72.9,0.96,58.9,70.9,57,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/57F59-12A/
+5f4294d200023100000002c2,Cesaroni Technology,116G126-13A,G126,reload,G,29,142,52.1,145,92.9,0.93,125.8,167.4,116,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/116G126-13A/
+5f4294d200023100000002c3,Cesaroni Technology,166H163-14A,H163,reload,H,29,187,78.2,187,108.8,1.02,162.7,216.9,166.3,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/166H163-14A/
+5f4294d200023100000002c4,Cesaroni Technology,229H255-14A,H255,reload,H,29,231,104.3,232,127.7,0.9,254.3,363,229.3,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/229H255-14A/
+5f4294d200023100000002c5,Cesaroni Technology,282H399-12A,H399,reload,H,29,320,132.6,294,161.4,0.71,399.3,545.8,282.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/282H399-12A/
+5f4294d200023100000002c6,Animal Motor Works,1951K1250-P,K1250,reload,K,54,491,915,1815,900,1.56,1252,1661,1951,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1951K1250-P/
+5f4294d200023100000002c7,Cesaroni Technology,168H87-12A,H87,reload,H,29,187,92.7,205,112.3,1.94,86.7,139.2,167.9,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/168H87-12A/
+5f4294d200023100000002c8,Cesaroni Technology,305H226-14A,H226,reload,H,29,365,175,360,185,1.35,225.6,362.3,305,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/305H226-14A/
+5f4294d200023100000002c9,Cesaroni Technology,287H340-14A,H340,reload,H,29,365,206.7,391,184.3,0.84,340.6,447.5,287.3,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/287H340-14A/
+5f4294d200023100000002ca,Cesaroni Technology,150G50-15A,G50,reload,G,38,127,77.7,218,140.3,2.87,52.5,78.8,150,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/150G50-15A/
+5f4294d200023100000002cb,Cesaroni Technology,286H100-15A,H100,reload,H,38,186,154.4,327,172.6,2.82,101.7,117.9,286.4,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/286H100-15A/
+5f4294d200023100000002cc,Cesaroni Technology,636I216-14A,I216,reload,I,38,367,312.5,601,288.5,2.94,216.1,379.5,636.1,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/636I216-14A/
+5f4294d200023100000002cd,Cesaroni Technology,2772L640-P,L640,reload,L,54,649,1293,2244,951,4.28,638.4,1590,2772,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2772L640-P/
+5f4294d200023100000002ce,Cesaroni Technology,4828L1410-P,L1410,reload,L,75,757,2875,5115,2240,3.43,1409,1670,4828,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/4828L1410-P/
+5f4294d200023100000002cf,AeroTech,I49N,I49,reload,I,38,184,205,398,193,7.68,49.4,63.7,383,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/I49N/
+5f4294d200023100000002d0,AeroTech,I59WN,I59,reload,I,38,232,272,487,215,7.99,60.8,172.9,486,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/I59WN/
+5f4294d200023100000002d1,Cesaroni Technology,159G125-14A,G125,reload,G,29,187,81.9,194.5,112.6,1.27,125.3,171.8,159.6,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/159G125-14A/
+5f4294d200023100000002d2,Cesaroni Technology,311H233-14A,H233,reload,H,29,320,163.7,327.6,163.9,1.33,233.5,354.7,311.5,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/311H233-14A/
+5f4294d200023100000002d3,Cesaroni Technology,5933M1770-P,M1770,reload,M,75,893,3520,5993,2473,3.34,1777,2195,5933,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/5933M1770-P/
+5f4294d200023100000002d4,Animal Motor Works,2730L1276-P,L1276,reload,L,54,728,1475,2960,1485,2.077,1276,1496,2729,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AMW/2730L1276-P/
+5f4294d200023100000002d5,Cesaroni Technology,2108K780-15A,K780,reload,K,54,489,1140,1700,560,2.696,779.9,1016,2108,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/2108K780-15A/
+5f4294d200023100000002d6,Cesaroni Technology,1679K630-15A,K630,reload,K,54,405,912,1410,498,2.677,629.1,787.3,1679,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/1679K630-15A/
+5f4294d200023100000002d7,Cesaroni Technology,1261J449-15A,J449,reload,J,54,321,624,1122,498,2.754,448.5,589.5,1261,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/1261J449-15A/
+5f4294d200023100000002d8,Cesaroni Technology,838J293-13A,J293,reload,J,54,237,416,840,424,2.848,292.7,386.1,837.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/838J293-13A/
+5f4294d200023100000002d9,Cesaroni Technology,465I150-11A,I150,reload,I,54,153,226,570,344,3.175,149.5,179.2,465.1,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/465I150-11A/
+5f4294d200023100000002da,Cesaroni Technology,491I218-14A,I218,reload,I,54,153,230,580,350,2.251,218.3,294.2,491.2,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/491I218-14A/
+5f4294d200023100000002db,Cesaroni Technology,683J250-15A,J250,reload,J,54,237,406,830,424,2.732,250,337.6,682.8,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/683J250-15A/
+5f4294d200023100000002dc,Cesaroni Technology,896J580-17A,J580,reload,J,38,510,588,1044,456,1.553,577.4,691.5,896.4,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/896J580-17A/
+5f4294d200023100000002dd,Cesaroni Technology,999J600-16A,J600,reload,J,38,510,551,906,355,1.655,603.5,721,998.6,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/999J600-16A/
+5f4294d200023100000002de,Cesaroni Technology,207H151-15A,H151,reload,H,29,231,109.1,238,128.9,1.38,150.8,214.8,207.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/207H151-15A/
+5f4294d200023100000002df,Cesaroni Technology,260H194-14A,H194,reload,H,29,276,136.4,284,147.6,1.34,194.3,292,260.3,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/260H194-14A/
+5f4294d200023100000002e0,Cesaroni Technology,6438M1300-P,M1300,reload,M,75,757,3437,5657,2220,4.94,1304,2827,6738,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/6438M1300-P/
+5f4294d200023100000002e1,Cesaroni Technology,17790N4100-P,N4100,reload,N,98,1239,9101,14750,5649,4.31,4127,4797,17790,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/17790N4100-P/
+5f4294d200023100000002e2,Animal Motor Works,8212M1630-P,M1630,reload,M,75,1039,3948,7237,3289,5.03,1633,6805,8212,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/8212M1630-P/
+5f4294d200023100000002e3,AeroTech,D10W,D10,SU,D,18,70,9.8,25.9,16.1,1.4,13.39,25.13,18.75,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/D10W/
+5f4294d200023100000002e4,AeroTech,L1170FJ,L1170,reload,L,75,665,2800,4990,2190,3.7,1141,1489,4232,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L1170FJ/
+5f4294d200023100000002e5,Cesaroni Technology,1016J360-15A,J360,reload,J,54,321,606,1104,498,2.804,362.3,559.3,1016,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/1016J360-15A/
+5f4294d200023100000002e6,Cesaroni Technology,985J595-16A,J595,reload,J,38,510,511,866,355,1.654,595.4,925.4,985,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/985J595-16A/
+5f4294d200023100000002e7,Cesaroni Technology,784J425-16A,J425,reload,J,38,419,405,700,295,1.837,426.9,631,783.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/784J425-16A/
+5f4294d200023100000002e8,Cesaroni Technology,658J357-17A,J357,reload,J,38,260,337,601,264,1.845,357,512.3,657.6,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/658J357-17A/
+5f4294d200023100000002e9,Cesaroni Technology,538I303-16A,I303,reload,I,38,302,270,500,230,1.774,303.2,415.6,537.6,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/538I303-16A/
+5f4294d200023100000002ea,Cesaroni Technology,413I236-17A,I236,reload,I,38,243,204,400,196,1.753,236.3,313.7,413,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/413I236-17A/
+5f4294d200023100000002eb,Cesaroni Technology,276H152-15A,H152,reload,H,38,185,138,298,160,1.914,152.4,212.4,275.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/276H152-15A/
+5f4294d200023100000002ec,Cesaroni Technology,141G78-15A,G78,reload,G,38,126,69,197,128,1.801,78.41,137.3,140.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/141G78-15A/
+5f4294d200023100000002ed,Cesaroni Technology,848J520-16A,J520,reload,J,38,510,498,850,352,1.634,519.4,658.2,848.4,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/848J520-16A/
+5f4294d200023100000002ee,Loki Research,J1000-LW,J1000,reload,J,38,625,573,1143,570,1.25,976,1400,1220,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/J1000-LW/
+5f4294d200023100000002ef,Loki Research,L480-LR,L480,reload,L,76,498,1814,3538,1724,6.4,500,567,3200,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/L480-LR/
+5f4294d200023100000002f0,Loki Research,M900-LR,M900,reload,M,76,785,3130,5530,2400,6,920,1060,5477,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/M900-LR/
+5f4294d200023100000002f1,Loki Research,M3000-LW,M3000,reload,M,76,1038,4350,7160,2810,3,2946,4780,8838,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/M3000-LW/
+5f4294d200023100000002f2,Loki Research,N3800-LW,N3800,reload,N,98,1016,6125,11600,5475,3.25,3851,4965,12500,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/N3800-LW/
+5f4294d200023100000002f3,Loki Research,HP-G69-SF,G69,reload,G,38,127,63,240,177,1.6,69,97,110,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/HP-G69-SF/
+5f4294d200023100000002f4,Cesaroni Technology,55F29-12A,F29,reload,F,29,98,30.9,105.8,74.9,1.9,28.9,36,54.8,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/55F29-12A/
+5f4294d200023100000002f5,Cesaroni Technology,381I224-15A,I224,reload,I,29,365,182.5,370,187.5,1.7,223.8,454.4,381.5,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/381I224-15A/
+5f4294d200023100000002f6,Cesaroni Technology,3147L935-P,L935,reload,L,54,649,1567,2542,975,3.371,933.8,1586,3147,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/3147L935-P/
+5f4294d200023100000002f7,Cesaroni Technology,8088M1790-P,M1790,reload,M,98,702,4706,8273,3567,4.53,1786,2093,8089,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/8088M1790-P/
+5f4294d200023100000002f8,Cesaroni Technology,11077N2600-P,N2600,reload,N,98,1010,6618,11480,4862,4.28,2586,3048,11080,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/11077N2600-P/
+5f4294d200023100000002f9,Cesaroni Technology,14263N3400-P,N3400,reload,N,98,1239,8282,13970,5688,4.19,3403,3742,14260,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/14263N3400-P/
+5f4294d200023100000002fa,Cesaroni Technology,7579M1520-P,M1520,reload,M,98,548,2981,6718,3737,4.97,1526,1825,7579,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/7579M1520-P/
+5f4294d200023100000002fb,Cesaroni Technology,9870M1800-P,M1800,reload,M,98,702,4802,8342,3540,5.49,1797,2241,9870,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/9870M1800-P/
+5f4294d200023100000002fc,Cesaroni Technology,13767N2850-P,N2850,reload,N,98,1010,6759,11690,4931,4.85,2836,3377,13770,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/13767N2850-P/
+5f4294d200023100000002fd,Cesaroni Technology,17613N2900-P,N2900,reload,N,98,1239,8449,14170,5721,6.14,2868,4165,17610,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/17613N2900-P/
+5f4294d200023100000002fe,Cesaroni Technology,5506M1230-P,M1230,reload,M,75,621,2900,4844,1944,4.48,1230,1587,5507,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/5506M1230-P/
+5f4294d200023100000002ff,Cesaroni Technology,7455M2150-P,M2150,reload,M,75,893,3835,6324,2489,3.47,2147,2614,7455,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/7455M2150-P/
+5f4294d20002310000000300,Cesaroni Technology,7388M2045-P,M2045,reload,M,75,893,3547,6071,2524,3.61,2047,2952,7388,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/7388M2045-P/
+5f4294d20002310000000301,Animal Motor Works,6774M2050-P,M2050,reload,M,75,1039,3870,7129,3259,3.31,2050,2554,6775,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/6774M2050-P/
+5f4294d20002310000000302,Gorilla Rocket Motors,K980BL,K980,reload,K,54,728,1230,2457,1227,2.17,981,1297,2123,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Gorilla/K980BL/
+5f4294d20002310000000303,Gorilla Rocket Motors,K470WC,K470,reload,K,54,728,1400,2327,927,5.28,464,1050,2450,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/K470WC/
+5f4294d20002310000000304,Gorilla Rocket Motors,K1075RT,K1075,reload,K,54,728,1314,2541,1227,2.24,1075,1247,2413,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/K1075RT/
+5f4294d20002310000000305,Gorilla Rocket Motors,L695BL,L695,reload,L,75,497,1650,3402,1752,3.84,699,1064,2669,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/L695BL/
+5f4294d20002310000000306,Gorilla Rocket Motors,L425WC,L425,reload,L,75,497,1750,3502,1752,7.95,424,756,3372,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/L425WC/
+5f4294d20002310000000307,Gorilla Rocket Motors,L1150WC,L1150,reload,L,75,497,1750,3502,1752,3.11,1149,1757,3575,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/L1150WC/
+5f4294d20002310000000308,Gorilla Rocket Motors,M1610BL,M1610,reload,M,75,1039,3674,6918,3244,3.71,1613,2206,5973,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/M1610BL/
+5f4294d20002310000000309,AeroTech,J99N,J99,reload,J,54,231,556,899,343,10.2,92.4,151.9,945.2,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J99N/
+5f4294d2000231000000030a,AeroTech,J510W,J510,reload,J,38,584.2,662,1080,418,2.27,509.9,1042,1162,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J510W/
+5f4294d2000231000000030b,AeroTech,M1780NT,M1780,reload,M,75,665,2560,4715,2155,3.1,1859,3056,5783,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M1780NT/
+5f4294d2000231000000030c,AeroTech,M1845NT,M1845,reload,M,98,597,3772,6682,2910,4.43,1875,3081,8307,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M1845NT/
+5f4294d2000231000000030d,AeroTech,N3300R,N3300,reload,N,98,1046,7512,12050,4538,4.37,3168,4301,14040,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/N3300R/
+5f4294d2000231000000030e,AeroTech,E20W,E20,SU,E,24,70,16.2,49,32.8,1.6,21.8,34.9,35,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/E20W/
+5f4294d2000231000000030f,Quest Aerospace,A8-3,A8,SU,A,18,70,6.3,13.1,6.8,0.38,4.84,11.14,1.86,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Quest/A8-3/
+5f4294d20002310000000310,Quest Aerospace,B4-4,B4,SU,B,18,70,10.4,16.6,6.2,0.91,4.22,12.81,3.84,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Quest/B4-4/
+5f4294d20002310000000311,Cesaroni Technology,93G80-14A,G80,reload,G,29,142,50,143.2,93.2,1.15,80.5,112.2,92.9,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/93G80-14A/
+5f4294d20002310000000312,Cesaroni Technology,502I120-15A,I120,reload,I,54,143,263.1,623.2,360.1,4.12,122.2,152,501.8,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/502I120-15A/
+5f4294d20002310000000313,Cesaroni Technology,6118M3100-P,M3100,reload,M,75,757,2903,5018,2115,1.99,3075,3709,6118,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/6118M3100-P/
+5f4294d20002310000000314,Cesaroni Technology,6162M1675-P,M1675,reload,M,75,757,3019,5223,2204,3.68,1674,2499,6162,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/6162M1675-P/
+5f4294d20002310000000315,Cesaroni Technology,7545M1590-P,M1590,reload,M,75,893,3590,6076,2486,4.74,1592,2499,7545,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/7545M1590-P/
+5f4294d20002310000000316,Cesaroni Technology,5472M2250-P,M2250,reload,M,75,621,2489,4415,1926,2.41,2268,2960,5472,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/5472M2250-P/
+5f4294d20002310000000317,Cesaroni Technology,5342M1560-P,M1560,reload,M,98,394,2452,4977,2525,3.42,1562,1805,5342,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/5342M1560-P/
+5f4294d20002310000000318,Cesaroni Technology,9994M3400-P,M3400,reload,M,98,702,4452,8108,3656,2.92,3421,3983,9995,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/9994M3400-P/
+5f4294d20002310000000319,Cesaroni Technology,17631N3800-P,N3800,reload,N,98,1239,8449,14260,5811,4.65,3787,5097,17630,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/17631N3800-P/
+5f4294d2000231000000031a,Cesaroni Technology,20146N5800-P,N5800,reload,N,98,1239,9021,14830,5809,3.49,5774,8035,20150,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/20146N5800-P/
+5f4294d2000231000000031b,Animal Motor Works,4701L1290-P,L1290,reload,L,76,785,2705,5399,2694,3.64,1291,1588,4701,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/4701L1290-P/
+5f4294d20002310000000370,Cesaroni Technology,159G54-12A,G54,reload,G,29,187,86.5,192.8,106.3,2.97,53.6,119.2,159.1,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/159G54-12A/
+5f4294d20002310000000371,Cesaroni Technology,298H159-15A,H159,reload,H,29,320,176.6,342.8,166.2,1.88,158.9,199.7,298.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/298H159-15A/
+5f4294d20002310000000372,Cesaroni Technology,1990K490-16A,K490,reload,K,54,488,1155,1854,699,4.08,485.5,590.9,1978,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1990K490-16A/
+5f4294d20002310000000373,Cesaroni Technology,6800M3700-P,M3700,reload,M,75,803,3019,5779,2760,1.83,3710,4158,6800,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/6800M3700-P/
+5f4294d20002310000000374,Cesaroni Technology,6287M2075-P,M2075,reload,M,75,893,3982,7191,3209,3.03,2075,3453,6287,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/6287M2075-P/
+5f4294d20002310000000375,Quest Aerospace,D8,D8,SU,D,24,70,22,45.6,23.6,2.2,8.44,28.88,18.59,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Quest/D8/
+5f4294d20002310000000376,Quest Aerospace,D5,D5,SU,D,20,96,24,44.1,20.1,4.61,3.82,16.8,17.61,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Quest/D5/
+5f4294d20002310000000377,AeroTech,K1000T,K1000,reload,K,75,382.9,1234,2602,1368,2.35,1066,1674,2512,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K1000T/
+5f4294d20002310000000378,Cesaroni Technology,56F120-14A,F120,reload,F,29,98,25.3,106.2,80.9,0.45,123.4,143.6,56,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/56F120-14A/
+5f4294d20002310000000379,Cesaroni Technology,110G250-14A,G250,reload,G,29,142,50.6,141.3,90.7,0.45,243.7,288.3,110,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/110G250-14A/
+5f4294d2000231000000037a,Cesaroni Technology,168H410-14A,H410,reload,H,29,187,75.9,182.5,106.6,0.41,409,522.8,167.7,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/168H410-14A/
+5f4294d2000231000000037b,Cesaroni Technology,396I140-14A,I140,reload,I,54,143,210.4,564.3,353.9,1.89,137.1,164,395.6,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/396I140-14A/
+5f4294d2000231000000037c,Cesaroni Technology,1597K400-14A,K400,reload,K,54,404,924.3,1551,626.7,4.01,398.6,484.5,1597,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1597K400-14A/
+5f4294d2000231000000037d,Cesaroni Technology,1526K160-6,K160,reload,K,54,404,772,1472,700,9.66,157.9,282.5,1526,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1526K160-6/
+5f4294d2000231000000037e,Cesaroni Technology,2285K260-P,K260,reload,K,54,572,1149,2047,898,8.68,263.3,438.1,2285,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2285K260-P/
+5f4294d2000231000000037f,Cesaroni Technology,2546K300-P,K300,reload,K,54,649,1266,2270,1004,8.38,304,561.8,2546,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2546K300-P/
+5f4294d20002310000000380,Cesaroni Technology,14272N1975-P,N1975,reload,N,98,1010,8560,13250,4690,7.23,1975,2568,14270,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/14272N1975-P/
+5f4294d20002310000000381,Cesaroni Technology,10347N10000-P,N10000,reload,N,98,1010,5200,9919,4719,1.01,10220,11560,10350,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/10347N10000-P/
+5f4294d20002310000000382,AeroTech,K375NW,K375,reload,K,54,579,1318,2106,788,5.78,430.6,1372,2228,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K375NW/
+5f4294d20002310000000383,AeroTech,K480W,K480,reload,K,54,579,1292,2078,786,4.26,545.3,1018,2273,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K480W/
+5f4294d20002310000000384,Gorilla Rocket Motors,K411BL,K411,reload,K,75,728,1132,2656,1524,4.33,411.9,596.2,1786,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/K411BL/
+5f4294d20002310000000385,Gorilla Rocket Motors,K670WC,K670,reload,K,75,728,1184,2706,1522,3.52,670,859.1,2365,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/K670WC/
+5f4294d20002310000000386,AeroTech,HP-G75M,G75,SU,G,29,123.9,66.8,131,64.2,1.61,74.74,102,120.4,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/AeroTech/HP-G75M/
+5f4294d20002310000000387,AeroTech,H170M,H170,reload,H,38,191,182.5,330,147.5,1.91,166.8,208,319.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H170M/
+5f4294d20002310000000388,AeroTech,J340M,J340,reload,J,38,337,365,577.3,212.3,1.836,354.1,605,651.7,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J340M/
+5f4294d20002310000000389,AeroTech,K540M,K540,reload,K,54,401,876.7,1275,398.3,2.85,557.4,854,1596,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K540M/
+5f4294d2000231000000038a,Quest Aerospace,A3T,A3,SU,A,13,55,3.6,8.8,5.2,2.09,0.82,2.79,1.71,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Quest/A3T/
+5f4294d2000231000000038b,R.A.T.T. Works,K350TR-P,K350,hybrid,K,64,908,1672,11660,9988,3.89,463,853,1861,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/RATT/K350TR-P/
+5f4294d2000231000000038c,R.A.T.T. Works,K600TR-P,K600,hybrid,K,64,908,2266,14410,12144,3.67,561,1223,2170,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/RATT/K600TR-P/
+5f4294d2000231000000038d,AeroTech,L400W,L400,reload,L,98,443.9,2696,5170,2474,12.24,379.1,770.2,4642,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L400W/
+5f4294d2000231000000038e,AeroTech,L1520T,L1520,reload,L,75,517.9,1854,3651,1797,2.36,1568,1765,3716,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L1520T/
+5f4294d2000231000000038f,AeroTech,I170G,I170,reload,I,54,147.1,227,528,301,2.4,171.8,207.3,418.5,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I170G/
+5f4294d20002310000000390,Cesaroni Technology,143G150-13A,G150,reload,G,24,228,65.9,159.9,94.0,0.97,146.7,247.4,142.5,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/143G150-13A/
+5f4294d20002310000000391,Cesaroni Technology,139G107-12A,G107,reload,G,24,228,75.7,169.8,94.1,1.3,106.9,230.7,139.1,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/139G107-12A/
+5f4294d20002310000000392,Cesaroni Technology,68F240-15A,F240,reload,F,24,133,30.3,91.8,61.5,0.29,236.2,285.9,68.3,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/68F240-15A/
+5f4294d20002310000000393,Cesaroni Technology,142G117-11A,G117,reload,G,24,228,79.1,172.5,93.4,1.22,116.8,181.2,142.3,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/142G117-11A/
+5f4294d20002310000000394,Cesaroni Technology,73F30-6A,F30,reload,F,24,133,40,102.2,62.2,2.36,31,56.8,73.1,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/73F30-6A/
+5f4294d20002310000000395,Cesaroni Technology,144G65-8A,G65,reload,G,24,228,80,174,94,2.23,64.7,159.7,144.3,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/144G65-8A/
+5f4294d20002310000000396,Cesaroni Technology,131G84-10A,G84,reload,G,24,228,77.3,172,94.7,1.56,84.2,132.3,131,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/131G84-10A/
+5f4294d20002310000000397,Cesaroni Technology,68F79-13A,F79,reload,F,24,133,40.1,107.5,67.4,0.86,78.8,98.3,67.8,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/68F79-13A/
+5f4294d20002310000000398,Cesaroni Technology,168H54-10A,H54,reload,H,29,187,96.6,209,112.4,3.12,53.8,105,167.7,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/168H54-10A/
+5f4294d20002310000000399,Cesaroni Technology,108G68-13A,G68,reload,G,29,142,59.9,155.9,96.0,1.61,67,94.1,107.8,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/108G68-13A/
+5f4294d2000231000000039a,Cesaroni Technology,217H135-12A,H135,reload,H,29,231,119.8,251.2,131.4,1.6,135.1,171.8,216.7,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/217H135-12A/
+5f4294d2000231000000039b,Cesaroni Technology,382I243-13A,I243,reload,I,29,365,212.1,398.6,186.5,1.57,242.7,445.8,381.7,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/382I243-13A/
+5f4294d2000231000000039c,Cesaroni Technology,650J270-13A,J270,reload,J,38,367,376,654.8,278.8,2.4,270.8,238.3,650.3,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/650J270-13A/
+5f4294d2000231000000039d,Cesaroni Technology,970J394-13A,J394,reload,J,38,500,572.1,938.9,366.8,2.46,394.1,515.7,970.4,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/970J394-13A/
+5f4294d2000231000000039e,Cesaroni Technology,137G58-13A,G58,reload,G,38,127,76.3,212.5,136.2,2.36,57.9,97.7,136.8,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/137G58-13A/
+5f4294d2000231000000039f,Cesaroni Technology,269H110-14A,H110,reload,H,38,186,152.6,325.3,172.7,2.47,109.3,127.5,269.1,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/269H110-14A/
+5f4294d200023100000003a0,Cesaroni Technology,411I175-14A,I175,reload,I,38,245,228.9,437.5,208.6,2.36,174.4,197.9,411.4,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/411I175-14A/
+5f4294d200023100000003a1,Cesaroni Technology,548I242-15A,I242,reload,I,38,303,305.2,549.9,244.7,2.264,242.1,284.7,548.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/548I242-15A/
+5f4294d200023100000003a2,Cesaroni Technology,684J290-15A,J290,reload,J,38,367,381.5,659.8,278.3,2.31,295.4,391.6,683.6,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/684J290-15A/
+5f4294d200023100000003a3,Cesaroni Technology,819J354-16A,J354,reload,J,38,421,457.8,778.2,320.4,2.31,354.7,521.8,818.7,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/819J354-16A/
+5f4294d200023100000003a4,Cesaroni Technology,614I100-17A,I100,reload,I,54,236,350.1,807,456.9,6.23,98.5,358.4,613.6,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/614I100-17A/
+5f4294d200023100000003a5,Cesaroni Technology,1211J140-P,J140,reload,J,54,329,680,1280,600,8.47,142.9,221.8,1211,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1211J140-P/
+5f4294d200023100000003a6,Cesaroni Technology,2021K261-P,K261,reload,K,54,488,1152,1932,780,7.78,259.8,370.1,2021,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2021K261-P/
+5f4294d200023100000003a7,Cesaroni Technology,821J430-18A,J430,reload,J,54,236,384,799.8,415.8,1.9,432.4,546.8,821.1,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/821J430-18A/
+5f4294d200023100000003a8,Cesaroni Technology,1266J760-19A,J760,reload,J,54,329,576,1077,501,1.67,757.7,937.3,1266,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1266J760-19A/
+5f4294d200023100000003a9,Cesaroni Technology,1633K940-18A,K940,reload,K,54,404,768,1367,599,1.75,934.8,1121,1633,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1633K940-18A/
+5f4294d200023100000003aa,Cesaroni Technology,8429M2020-P,M2020,reload,M,75,893,4349,7032,2683,4.17,2022,2680,8429,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/8429M2020-P/
+5f4294d200023100000003ab,Cesaroni Technology,2946L820-P,L820,reload,L,75,486,1760,3420,1660,3.59,819.9,984.8,2946,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2946L820-P/
+5f4294d200023100000003ac,Cesaroni Technology,6827M2080-P,M2080,reload,M,75,1025,4107,7040,2933,3.28,2082,2611,6827,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/6827M2080-P/
+5f4294d200023100000003ad,Cesaroni Technology,8187M1545-P,M1545,reload,M,75,1025,4835,7878,3043,5.29,1547,1840,8187,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/8187M1545-P/
+5f4294d200023100000003ae,Cesaroni Technology,29920O3700-P,O3700,reload,O,161,957,17160,31350,14190,8.19,3654,4082,29920,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/29920O3700-P/
+5f4294d200023100000003af,Animal Motor Works,2245K1075-P,K1075,reload,K,54,728,1259,2639,1380,2.09,1073,1607,2245,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/2245K1075-P/
+5f4294d200023100000003b0,AeroTech,F30FJ,F30,SU,F,24,95,31.2,70.6,39.4,1.55,30.4,40.6,47,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F30FJ/
+5f4294d200023100000003b1,AeroTech,HP-G138T,G138,reload,G,29,124,70,148,78,1.14,138,190.1,157.1,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/HP-G138T/
+5f4294d200023100000003b2,Cesaroni Technology,7649M1290-P,M1290,reload,M,98,548,4295,7411,3116,5.94,1288,1562,7649,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/7649M1290-P/
+5f4294d200023100000003b3,Cesaroni Technology,10367N1800-P,N1800,reload,N,98,702,5727,9180,3453,5.89,1760,2216,10370,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/10367N1800-P/
+5f4294d200023100000003b4,Cesaroni Technology,15227N2501-P,N2501,reload,N,98,1010,8496,13310,4814,6.09,2502,3892,15230,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/15227N2501-P/
+5f4294d200023100000003b5,Animal Motor Works,1581K935-P,K935,reload,K,54,403,732,1508,776,1.7,933.2,1073,1581,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1581K935-P/
+5f4294d200023100000003b6,Animal Motor Works,1852K580-P,K580,reload,K,54,491,895,1823,928,3.19,579,1077,1852,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1852K580-P/
+5f4294d200023100000003b7,AeroTech,I350R,I350,SU,I,38,355.6,348,616,268,1.86,340,473,634.6,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I350R/
+5f4294d200023100000003b8,Cesaroni Technology,25E75-17A,E75,reload,E,24,69,104,52,-52,0.33,74.3,99.9,24.8,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/25E75-17A/
+5f4294d200023100000003b9,Cesaroni Technology,114G100-14A,G100,reload,G,24,228,63.3,159,95.7,1.17,98.1,178.8,114.5,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/114G100-14A/
+5f4294d200023100000003ba,Cesaroni Technology,137G127-14A,G127,reload,G,24,228,70.5,166,95.5,1.08,127.4,182.1,137.3,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/137G127-14A/
+5f4294d200023100000003bb,Cesaroni Technology,74F85-15A,F85,reload,F,24,133,33.7,96,62.3,0.87,85,105.6,73.6,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/74F85-15A/
+5f4294d200023100000003bc,Cesaroni Technology,1874K740-18A,K740,reload,K,54,404,846.2,1469,622.8,2.53,740.1,883.9,1874,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1874K740-18A/
+5f4294d200023100000003bd,Cesaroni Technology,867J244-14A,J244,reload,J,54,236,472.1,911,438.9,3.55,244.3,270.3,867.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/867J244-14A/
+5f4294d200023100000003be,Cesaroni Technology,1281K360-13A,K360,reload,K,54,329,708.2,1232,523.8,3.52,363.6,405.5,1281,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1281K360-13A/
+5f4294d200023100000003bf,Cesaroni Technology,7521M840-P,M840,reload,M,75,879.3,4249,6954,2705,9,837.9,2043,7521,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/7521M840-P/
+5f4294d200023100000003c0,Cesaroni Technology,2406K555-P,K555,reload,K,75,350,1407,2759,1352,4.33,555.1,646.7,2406,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2406K555-P/
+5f4294d200023100000003c1,Cesaroni Technology,3683L851-P,L851,reload,L,75,486,2110,3789,1679,4.34,849.1,989.9,3683,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/3683L851-P/
+5f4294d200023100000003c2,Cesaroni Technology,19318N3301-P,N3301,reload,N,98,1239,10660,16530,5870,5.86,3294,5076,19320,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/19318N3301-P/
+5f4294d200023100000003c3,Cesaroni Technology,518I165-17A,I165,reload,I,54,69,230.1,594,363.9,3.19,162.6,190.5,512.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/518I165-17A/
+5f4294d200023100000003c4,Cesaroni Technology,30795O25000-P,O25000,SU,O,132,1407,14470,23560,9090,1.31,23510,29280,30790,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/30795O25000-P/
+5f4294d200023100000003c5,AeroTech,H178DM,H178,reload,H,38,191,177,324,147,1.74,162,202,283,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H178DM/
+5f4294d200023100000003c6,AeroTech,I327DM,I327,reload,I,38,337,354,628,274,1.72,327,400,539,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I327DM/
+5f4294d200023100000003c7,AeroTech,K456DM,K456,reload,K,54,401,866,1484,618,2.89,438,534,1281,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K456DM/
+5f4294d200023100000003c8,AeroTech,L900DM,L900,reload,L,75,665,2472,4724,2252,4.4,900,,3868,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L900DM/
+5f4294d200023100000003c9,AeroTech,K1103X,K1103,reload,K,54,401,830,1459,629,1.6,1103,1780,1789,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K1103X/
+5f4294d200023100000003ca,Gorilla Rocket Motors,M1465BL,M1465,reload,M,98,870,4992,9801,4809,5.11,1465,2219,7532,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/M1465BL/
+5f4294d200023100000003cb,Gorilla Rocket Motors,M1025WC,M1025,reload,M,98,870,5329,10140,4811,9.36,1025,1852,9580,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/M1025WC/
+5f4294d200023100000003cc,AeroTech,M1305M,M1305,reload,M,98,597,4080,7098,3018,4.8,1406,2098,6891,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M1305M/
+5f4294d200023100000003cd,AeroTech,M1075DM,M1075,reload,M,98,597,3846,6971,3125,5.2,1070,1330,5571,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M1075DM/
+5f4294d200023100000003ce,AeroTech,L1040DM,L1040,reload,L,75,681,2602,4717,2115,3.79,992,1255,3769,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L1040DM/
+5f4294d200023100000003cf,Cesaroni Technology,26E31-15A,E31,reload,E,24,69,11.1,52,40.9,0.85,30.8,52.6,26.1,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/26E31-15A/
+5f4294d200023100000003d0,Cesaroni Technology,24E22-13A,E22,reload,E,24,69,13.4,56.5,43.1,1.03,23.4,34.4,24.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/24E22-13A/
+5f4294d200023100000003d1,Cesaroni Technology,60F50-13A,F50,reload,F,24,133,31.7,93.9,62.2,1.19,50,69.9,59.7,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/60F50-13A/
+5f4294d200023100000003d2,Cesaroni Technology,75F51-12A,F51,reload,F,24,133,33,95,62,1.5,50,85.1,75,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/75F51-12A/
+5f4294d200023100000003d3,Cesaroni Technology,1013J453-16A,J453,reload,J,38,500,585.5,964.3,378.8,2.24,452.7,725.3,1013,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1013J453-16A/
+5f4294d200023100000003d4,Cesaroni Technology,654J316-17A,J316,reload,J,38,367,256.3,607.1,350.8,2.08,315.1,448.7,654.3,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/654J316-17A/
+5f4294d200023100000003d5,Cesaroni Technology,2833L805-P,L805,reload,L,54,649,1640,2503,863,3.52,804.5,1634,2833,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2833L805-P/
+5f4294d200023100000003d6,Cesaroni Technology,1997K650-21A,K650,reload,K,54,488,1135,1710,575,3.07,651.5,1355,1997,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1997K650-21A/
+5f4294d200023100000003d7,Cesaroni Technology,2330K2000-P,K2000,reload,K,75,350,1102,2465,1363,1.14,2036,2481,2330,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2330K2000-P/
+5f4294d200023100000003d8,Cesaroni Technology,3300L3200-P,L3200,reload,L,75,486,1555,3264,1709,1.03,3209,3723,3300,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/3300L3200-P/
+5f4294d200023100000003d9,Cesaroni Technology,3419L645-P,L645,reload,L,75,486,2072,3752,1680,5.3,644.8,776.6,3420,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/3419L645-P/
+5f4294d200023100000003da,Cesaroni Technology,1955K735-P,K735,reload,K,75,350,1173,2509,1336,2.66,735.7,911,1955,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1955K735-P/
+5f4294d200023100000003db,Cesaroni Technology,2856L910-P,L910,reload,L,75,350,1270,2616,1346,3.15,907.1,1086,2856,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2856L910-P/
+5f4294d200023100000003dc,Cesaroni Technology,4263L1350-P,L1350,reload,L,75,486,1905,3571,1666,3.16,1350,1673,4263,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/4263L1350-P/
+5f4294d200023100000003dd,Cesaroni Technology,2430K661-P,K661,reload,K,75,350,1182,2528,1346,3.68,660.5,761.3,2430,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2430K661-P/
+5f4294d200023100000003de,Cesaroni Technology,3727L1050-P,L1050,reload,L,75,486,1774,3448,1674,3.56,1046,1208,3727,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/3727L1050-P/
+5f4294d200023100000003df,Cesaroni Technology,17907N2540-P,N2540,reload,N,98,1239,10700,16280,5580,7.04,2543,2915,17910,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/17907N2540-P/
+5f4294d200023100000003e0,Cesaroni Technology,5604M1830-P,M1830,reload,M,75,621,2542,4524,1982,3.07,1827,2342,5604,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/5604M1830-P/
+5f4294d200023100000003e1,Cesaroni Technology,6268M1401-P,M1401,reload,M,75,757,3508,5774,2266,4.49,1396,1670,6268,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/6268M1401-P/
+5f4294d200023100000003e2,Cesaroni Technology,5880M1160-P,M1160,reload,M,75,757,3454,5698,2244,5.07,1160,1382,5880,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/5880M1160-P/
+5f4294d200023100000003e3,Estes Industries,E12,E12,SU,E,24,95,35.9,58.7,22.8,2.44,11.17,33.29,27.24,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Estes/E12/
+5f4294d200023100000003e4,Estes Industries,E30,E30,SU,E,24,70,17.8,47,29.2,1.02,32.95,49.3,33.56,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Estes/E30/
+5f4294d200023100000003e5,Estes Industries,F26,F26,SU,F,29,98,43.1,100.8,57.7,2.31,26.96,39.16,62.19,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Estes/F26/
+5f4294d200023100000003e6,Estes Industries,F50,F50,SU,F,29,98,37.9,84.4,46.5,1.43,53.73,79.59,76.83,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Estes/F50/
+5f4294d200023100000003e7,Estes Industries,G40,G40,SU,G,29,124,55.1,122.9,67.8,2.38,40.88,84.51,97.14,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Estes/G40/
+5f4294d200023100000003e8,Estes Industries,G80,G80,SU,G,29,128,62.5,128.3,65.8,1.7,77.6,108.5,136.6,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/Estes/G80/
+5f4294d200023100000003e9,Cesaroni Technology,9977M2245-P,M2245,reload,M,75,1025,5074,8182,3108,4.29,2326,3357,9977,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/9977M2245-P/
+5f4294d200023100000003ea,Cesaroni Technology,140G145-15A,G145,reload,G,24,228,66.7,161.9,95.2,0.96,145.2,346.9,139.7,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Cesaroni/140G145-15A/
+5f4294d200023100000003eb,Cesaroni Technology,12066N2200-P,N2200,reload,N,98,1010,6122,11360,5238,5.55,2174,2879,12070,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/12066N2200-P/
+5f4294d200023100000003ec,Cesaroni Technology,567I125-10A,I125,reload,I,38,367,335,647,312,4.41,128.5,294.3,566.6,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/567I125-10A/
+5f4294d200023100000003ed,Cesaroni Technology,8634M6400-P,M6400,reload,M,98,702,4175,7919,3744,1.36,6365,7238,8634,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/8634M6400-P/
+5f4294d200023100000003ee,Cesaroni Technology,21062O3400-P,O3400,reload,O,98,1239,10930,16840,5910,6.16,3417,4750,21060,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/21062O3400-P/
+5f4294d200023100000003f0,AeroTech,M685W,M685,reload,M,75,935.9,4320,7008,2688,11.5,657,1517,7561,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M685W/
+5f4294d200023100000003f1,AeroTech,HP-H135W,H135,SU,H,29,216,82,212,130,1.95,115.9,159.9,225.8,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/HP-H135W/
+5f4294d200023100000003f2,Estes Industries,F15,F15,SU,F,29,114,60,102,42,3.45,14.38,25.26,49.61,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Estes/F15/
+5f4294d200023100000003f3,AeroTech,HP-H195NT,H195,SU,H,29,203,115,197,82,1.14,206.7,247.2,236.1,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/HP-H195NT/
+5f4294d200023100000003f4,Cesaroni Technology,13628N5600-P,N5600,reload,N,98,1010,6363,11280,4917,2.42,5636,6789,13630,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/13628N5600-P/
+5f4294d200023100000003f5,AeroTech,HP-I140W,I140,SU,I,38,202.7,183,356,173,2.4,140,181,336,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/HP-I140W/
+5f4294d200023100000003f6,AeroTech,HP-I280DM,I280,SU,I,38,356.4,355,616,261,1.9,280,386,561,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/HP-I280DM/
+5f4294d200023100000003f7,AeroTech,HP-J270W,J270,SU,J,38,356.4,381,642,261,2.6,270,356,703,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/HP-J270W/
+5f4294d200023100000003f8,Estes Industries,E16,E16,SU,E,29,114,40,84,44,2.09,15.97,26.44,33.38,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Estes/E16/
+5f4294d200023100000003f9,AeroTech,G125T,G125,SU,G,29,124,59.6,125,65.4,0.95,125,160,128,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/G125T/
+5f4294d200023100000003fa,AeroTech,HP-H115DM,H115,SU,H,29,203,113,205,92,1.5,115,126,172,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/HP-H115DM/
+5f4294d200023100000003fb,AeroTech,HP-I500T,I500,SU,I,38,356,312,576,264,1.24,500,613,620,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/HP-I500T/
+5f4294d200023100000003fc,AeroTech,L1365M,L1365,reload,L,75,665,2648,4908,2260,3.5,1365,1735,4780,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L1365M/
+5f4294d200023100000003fd,AeroTech,L1250DM,L1250,reload,L,75,801,2565,5647,3082,3.7,1254,2042,4374,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L1250DM/
+5f4294d200023100000003fe,AeroTech,N2220DM,N2220,reload,N,98,1046,7183,12000,4817,5.4,2199,4472,10660,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/N2220DM/
+5f4294d200023100000003ff,AeroTech,F44W,F44,SU,F,24,70,19.7,48,28.3,1,44,50,41.5,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F44W/
+5f4294d20002310000000400,AeroTech,G74W,G74,SU,G,29,93,39.3,87,47.7,1.1,74,95,82.75,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/G74W/
+5f4294d20002310000000401,Gorilla Rocket Motors,O2700BL,O2700,reload,O,152,1206,15150,33340,18190,9.2,2645,3920,24330,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/O2700BL/
+5f4294d20002310000000402,Southern Cross Rocketry,SCR-B6,B6,SU,B,18,70,6,19,13,1.26,3.83,12.98,4.84,Austrialian Model Rocket Society Inc.,OOP,http://www.thrustcurve.org/motors/SCR/SCR-B6/
+5f4294d20002310000000403,Southern Cross Rocketry,SCR-C6,C6,SU,C,18,70,12,25,13,2.89,3.06,12.31,8.83,Austrialian Model Rocket Society Inc.,OOP,http://www.thrustcurve.org/motors/SCR/SCR-C6/
+5f4294d20002310000000404,Southern Cross Rocketry,SCR-A8,A8,SU,A,18,70,3,15,12,0.75,3.17,7.18,2.38,Austrialian Model Rocket Society Inc.,OOP,http://www.thrustcurve.org/motors/SCR/SCR-A8/
+5f4294d20002310000000405,AeroTech,HP-H182R,H182,SU,H,29,203,115,207,92,1.2,182,192,218,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/HP-H182R/
+5f4294d20002310000000406,AeroTech,HP-I205W,I205,SU,I,29,305,188,315,127,1.7,205,253,345,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/HP-I205W/
+5f4294d20002310000000407,AeroTech,HP-H45W,H45,SU,H,38,203,180,365,185,6,45,87,320,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/HP-H45W/
+5f4294d20002310000000408,AeroTech,HP-J425R,J425,SU,J,38,356,364,631,267,1.63,417.6,473.3,680.3,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/HP-J425R/
+5f4294d20002310000000409,AeroTech,HP-I65W,I65,SU,I,54,218,377,752,375,7.92,80.16,145,635,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/HP-I65W/
+5f4294d2000231000000040a,AeroTech,HP-K535W,K535,SU,K,54,358,745,1264,519,2.8,535,655,1434,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/HP-K535W/
+5f4294d2000231000000040b,AeroTech,HP-L1000W,L1000,SU,L,54,635,1400,2194,794,2.7,1000,1261,2714,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/HP-L1000W/
+5f4294d2000231000000040c,AeroTech,C3.4T,C3,reload,C,18,72,5.2,23.9,18.7,2.86,3.14,9.08,8.96,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/C3.4T/
+5f4294d2000231000000040d,AeroTech,D2.3T,D2,reload,D,18,72,10.7,29.3,18.6,8.14,2.12,10.14,17.21,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/D2.3T/
+5f4294d2000231000000040e,Cesaroni Technology,53F70-14A,F70,reload,F,24,101,22.5,73,50.5,0.77,69.1,97,52.9,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/53F70-14A/
+5f4294d2000231000000040f,Cesaroni Technology,50F51-13A,F51,reload,F,24,101,22,73,51,1,49.6,69.4,49.9,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/50F51-13A/
+5f4294d20002310000000410,Cesaroni Technology,53F32-12A,F32,reload,F,29,98,29.9,107,77.1,1.67,31.6,49.3,52.8,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/53F32-12A/
+5f4294d20002310000000411,Cesaroni Technology,56F31-12A,F31,reload,F,29,98,70,102,32,1.78,31.1,65,55.5,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/56F31-12A/
+5f4294d20002310000000412,Cesaroni Technology,143G33-9A,G33,reload,G,29,187,79.1,197,117.9,4.38,32.7,66.1,143.1,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/143G33-9A/
+5f4294d20002310000000413,Cesaroni Technology,186H42-10A,H42,reload,H,29,231,105.5,242,136.5,4.41,42.2,83.5,186,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/186H42-10A/
+5f4294d20002310000000414,Cesaroni Technology,234H53-12A,H53,reload,H,29,276,131.9,286,154.1,4.44,52.7,101.8,234.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/234H53-12A/
+5f4294d20002310000000415,Cesaroni Technology,395I55-9A,I55,reload,I,38,245,223.8,437,213.2,7.51,55.2,94.5,394.6,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/395I55-9A/
+5f4294d20002310000000416,Cesaroni Technology,644J94-P,J94,reload,J,38,367,372.9,660,287.1,6.82,94.4,172.5,644,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/644J94-P/
+5f4294d20002310000000417,Cesaroni Technology,949J150-P,J150,reload,J,38,500,567.7,951,383.3,6.4,148.4,343.2,949.2,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/949J150-P/
+5f4294d20002310000000418,Cesaroni Technology,2645L265-P,L265,reload,L,54,649,1603,2481,878,9.91,266.8,471.1,2645,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2645L265-P/
+5f4294d20002310000000419,Cesaroni Technology,1711K520-17A,K520,reload,K,54,404,944,1576,632,3.29,520.2,619.2,1711,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/1711K520-17A/
+5f4294d2000231000000041a,Cesaroni Technology,2130K600-17A,K600,reload,K,54,488,1180,1892,712,3.55,600.3,799.7,2130,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2130K600-17A/
+5f4294d2000231000000041b,Cesaroni Technology,2377K711-18A,K711,reload,K,54,572,1398,2198,800,3.35,710.4,1701,2377,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/2377K711-18A/
+5f4294d2000231000000041c,Cesaroni Technology,699J145-19A,J145,reload,J,54,236,417,837,420,4.87,143.7,505.3,699.1,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/699J145-19A/
+5f4294d2000231000000041d,Cesaroni Technology,5198M1101-P,M1101,reload,M,75,621,2993,4938,1945,4.68,1111,1475,5198,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/5198M1101-P/
+5f4294d2000231000000041e,Cesaroni Technology,4937L395-P,L395,reload,L,75,757,3423,5706,2283,12.52,393.7,587.5,4937,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/4937L395-P/
+5f4294d2000231000000041f,Cesaroni Technology,16803N1560-P,N1560,reload,N,98,1239,9946,15860,5914,10.76,1561,3216,16800,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/Cesaroni/16803N1560-P/
+5f4294d20002310000000420,Animal Motor Works,1337K590-P,K590,reload,K,54,403,964,1717,753,2.26,591.2,723.9,1337,Canadian Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/1337K590-P/
+5f4294d20002310000000421,Gorilla Rocket Motors,I235WC,I235,reload,I,38,249,173,466,293,1.4,235,291.3,324,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/I235WC/
+5f4294d20002310000000422,Gorilla Rocket Motors,I392BL,I392,reload,I,38,370,270,657,387,1.2,392,508.2,416.1,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/I392BL/
+5f4294d20002310000000423,Gorilla Rocket Motors,I462WC,I462,reload,I,38,370,288,678,390,1.2,462,557.1,556.7,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/I462WC/
+5f4294d20002310000000424,Gorilla Rocket Motors,J607WC,J607,reload,J,38,370,370,824,454,1.15,607,803.6,677.9,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/J607WC/
+5f4294d20002310000000425,Gorilla Rocket Motors,K695BT,K695,reload,K,54,402,816,1497,681,2.11,695,922.3,1463,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/K695BT/
+5f4294d20002310000000426,Gorilla Rocket Motors,K828BT,K828,reload,K,54,491,870,1836,966,2.16,828,1301,1786,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/K828BT/
+5f4294d20002310000000427,Gorilla Rocket Motors,K235WC,K235,reload,K,75,728,1180,2770,1590,9.1,235,428.2,2074,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/K235WC/
+5f4294d20002310000000428,Gorilla Rocket Motors,M745WC,M745,reload,M,75,787,2950,5620,2670,7.75,745,1424,5368,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/M745WC/
+5f4294d20002310000000429,Gorilla Rocket Motors,M1085WC,M1085,reload,M,75,1039,3810,7058,3248,7,1085,2267,6958,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/M1085WC/
+5f4294d2000231000000042a,Gorilla Rocket Motors,M2925WC,M2925,reload,M,75,1039,3810,7058,3248,2.71,2925,4532,7898,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/M2925WC/
+5f4294d2000231000000042b,Gorilla Rocket Motors,M1565BL,M1565,reload,M,98,870,4992,9801,4809,5.11,1565,2219,7533,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/M1565BL/
+5f4294d2000231000000042c,Gorilla Rocket Motors,N2717WC,N2717,reload,N,98,870,5328,10140,4812,4.1,2717,4200,10810,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/N2717WC/
+5f4294d2000231000000042d,Gorilla Rocket Motors,N1720WC,N1720,reload,N,98,1213,7380,15420,8040,8.3,1720,3613,14240,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/N1720WC/
+5f4294d2000231000000042e,Gorilla Rocket Motors,O2645BL,O2645,reload,O,152,1203,15150,33340,18190,9.18,2645,3920,24330,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/O2645BL/
+5f4294d2000231000000042f,Gorilla Rocket Motors,O4925WC,O4925,reload,O,152,1203,17420,33880,16460,6.71,4925,6827,33010,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/O4925WC/
+5f4294d20002310000000430,Gorilla Rocket Motors,J535BT,J535,reload,J,54,326,635,1225,590,2.07,535,662.4,1114,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/J535BT/
+5f4294d20002310000000431,AeroTech,M1350W,M1350,SU,M,75,622,2690,4808,2118,3.817,1357,1765,5178,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M1350W/
+5f4294d20002310000000432,AeroTech,HP-H550ST,H550,SU,H,38,206,176,316,140,0.56,552,640,312,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/HP-H550ST/
+5f4294d20002310000000433,Loki Research,J300LR,J300,reload,J,54,327,620,1315,695,4.1,297,401,1208,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/J300LR/
+5f4294d20002310000000434,Loki Research,K527LR,K527,reload,K,54,492,1015,1973,958,3.9,526,754,1983,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/K527LR/
+5f4294d20002310000000435,Loki Research,M1650LC,M1650,reload,M,76,784,3230,5630,2400,4,1648,3719,6535,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/M1650LC/
+5f4294d20002310000000436,Loki Research,M3464LB,M3464,reload,M,76,1038,4464,7597,3133,2.7,3464,4328,9395,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/M3464LB/
+5f4294d20002310000000437,Gorilla Rocket Motors,L1112BT,L1112,reload,L,75,498,1800,3628,1828,3.29,1127,1297,3709,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/L1112BT/
+5f4294d20002310000000438,Gorilla Rocket Motors,M1952BT,M1952,reload,M,75,785,2970,5443,2473,3.09,1952,2692,6032,"Tripoli Rocketry Association, Inc.",OOP,http://www.thrustcurve.org/motors/Gorilla/M1952BT/
+5f4294d20002310000000439,Loki Research,J1026CT,J1026,reload,J,38,625.5,616,1172,556,1.2,1026,1212,1267,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/J1026CT/
+5f4294d2000231000000043a,Loki Research,K1127-LB,K1127,reload,K,38,625.5,624,1172,548,1.24,1029,1428,1285,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/K1127-LB/
+5f4294d2000231000000043b,Loki Research,L840CT,L840,reload,L,76,498,2074,3748,1674,4.6,834,1170,3889,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/L840CT/
+5f4294d2000231000000043c,Loki Research,M1969SF,M1969,reload,M,76,1038,4266,7189,2923,3.7,1966,2447,7296,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/M1969SF/
+5f4294d2000231000000043d,Loki Research,L1040LR,L1040,reload,L,54,736,1684,2962,1278,3.57,1036,1422,3707,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/L1040LR/
+5f4294d2000231000000043e,Loki Research,L2050LW,L2050,reload,L,54,1114,2388,4056,1668,2.34,2052,3331,4802,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/L2050LW/
+5f4294d2000231000000043f,AeroTech,J250W,J250,SU,J,54,218.2,363,708,345,2.7,260,338,704,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J250W/
+5f4294d20002310000000440,AeroTech,H100W_DMS,H100,SU,H,38,153.1,121,261,140,2.32,97.7,137.8,226.8,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H100W_DMS/
+5f4294d20002310000000441,AeroTech,L1090W,L1090,reload,L,54,625.8,1400,2432,1032,2.45,1090,1487,2671,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L1090W/
+5f4294d20002310000000442,AeroTech,H130W,H130,reload,H,38,152,120,237,117,1.65,130,260,210,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H130W/
+5f4294d20002310000000443,AeroTech,I180W,I180,reload,I,38,191,180,385,205,1.8,180,362,326,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I180W/
+5f4294d20002310000000444,AeroTech,L2500ST,L2500,reload,L,98,443,2313,4989,2676,1.86,2504,2830,4668,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L2500ST/
+5f4294d20002310000000445,AeroTech,M4500ST,M4500,reload,M,98,597,3425,6622,3197,1.6,4533,5549,7301,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M4500ST/
+5f4294d20002310000000446,Loki Research,K627LR,K627,reload,K,38,625.5,688,1236,548,2.42,627,987,1519,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/K627LR/
+5f4294d20002310000000447,Loki Research,H125-CT,H125,reload,H,38,177.8,122,342,220,1.94,124,206,240,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/H125-CT/
+5f4294d20002310000000448,Loki Research,I377-CT,I377,reload,I,38,292.1,250,560,310,1.38,377,659,522,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/I377-CT/
+5f4294d20002310000000449,Loki Research,G66-LR,G66,reload,G,38,122.2,72,250,178,1.94,69,115,134,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/G66-LR/
+5f4294d2000231000000044a,Loki Research,G70-CT,G70,reload,G,38,122.2,64,242,178,1.7,70,101,119,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/G70-CT/
+5f4294d2000231000000044b,Loki Research,HP-G94-IB,G94,reload,G,38,122,62,240,178,1.29,94,131,121,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/HP-G94-IB/
+5f4294d2000231000000044c,Loki Research,M1378LR,M1378,reload,M,54,1108,2600,4331,1731,3.88,1378,2270,5363,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/M1378LR/
+5f4294d2000231000000044d,AeroTech,M6000ST,M6000,reload,M,98,808,3868,8030,4162,1.38,5959,6789,8247,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M6000ST/
+5f4294d2000231000000044e,AeroTech,H219T,H219,SU,H,38,155,109,261,152,1.05,222,279,233,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H219T/
+5f4294d2000231000000044f,AeroTech,J450DM,J450,SU,J,54,359,510,1223,713,2.27,465,558,1055,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J450DM/
+5f4294d20002310000000450,AeroTech,K400C,K400,SU,K,54,359,493,1194,701,3.2,409,546,1304,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K400C/
+5f4294d20002310000000451,AeroTech,K850DM,K850,SU,K,54,635,1224,2041,817,2,922,1094,1869,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K850DM/
+5f4294d20002310000000452,AeroTech,K990DM,K990,reload,K,54,598,1224,2109,885,2.04,931,1075,1867,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K990DM/
+5f4294d20002310000000453,AeroTech,K2050ST,K2050,reload,K,54,383,674,1292,618,0.73,1874,2086,1384,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K2050ST/
+5f4294d20002310000000454,AeroTech,M1340W,M1340,SU,M,98,557,4036,6998,2962,5.5,1340,1865,7369,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M1340W/
+5f4294d20002310000000455,AeroTech,H283ST-15A,H283,SU,H,38,155,97,247,150,0.7,283,327,201,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H283ST-15A/
+5f4294d20002310000000456,AeroTech,H550ST,H550,reload,H,38,213,145,323,178,0.57,550,667,320,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H550ST/
+5f4294d20002310000000457,AeroTech,L875DM,L875,SU,L,75,638,2472,4577,2105,4.44,875,1355,3887,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L875DM/
+5f4294d20002310000000458,AeroTech,J435WS,J435,SU,J,38,365.9,352,616.4,264.4,1.64,441.6,712.9,742.8,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J435WS/
+5f4294d20002310000000459,AeroTech,J520W,J520,reload,J,38,502,381,757.4,376.4,1.38,487.4,902.7,671.3,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J520W/
+5f4294d2000231000000045a,AeroTech,F67W,F67,SU,F,29,83,30,80.8,50.8,0.88,69,86,61.1,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F67W/
+5f4294d2000231000000045b,Quest Aerospace,A3,A3,SU,A,18,81,2.1,18.2,16.1,0.77,3.24,8.4,2.5,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Quest/A3/
+5f4294d2000231000000045c,Quest Aerospace,B4,B4,SU,B,18,81,3.6,19.8,16.2,1.1,4.4,7.5,4.86,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Quest/B4/
+5f4294d2000231000000045d,AeroTech,F51NT,F51,reload,F,24,95,26.5,81,54.5,0.99,55.89,76.53,55.11,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F51NT/
+5f4294d2000231000000045e,Quest Aerospace,C12,C12,SU,C,18,78.7,10.4,23.7,13.3,0.84,11.7,17.5,9.8,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Quest/C12/
+5f4294d2000231000000045f,Quest Aerospace,D16,D16,SU,D,18,79.7,12.5,25.6,13.1,0.79,15.6,22.3,12.4,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Quest/D16/
+5f4294d20002310000000460,AeroTech,F62FJ,F62,reload,F,24,95,32.2,88.1,55.9,0.84,56.91,73.1,47.57,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F62FJ/
+5f4294d20002310000000461,AeroTech,F63R,F63,reload,F,24,95,27.6,82.2,54.6,0.85,58.06,69.94,49.5,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F63R/
+5f4294d20002310000000462,AeroTech,G8ST,G8,SU,G,29,156,83.4,157.1,73.7,19.81,6.56,7.85,130,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/G8ST/
+5f4294d20002310000000463,AeroTech,G11,G11,SU,G,29,152.4,82,153.7,71.7,13.6,10.2,28.9,139,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/G11/
+5f4294d20002310000000464,AeroTech,G12ST,G12,SU,G,29,156,82,150.3,68.3,12.7,11.31,30.88,144,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/G12ST/
+5f4294d20002310000000465,Loki Research,J-326-LR,J326,reload,J,38,417,360,766,406,2.25,326.2,925.8,732.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/J-326-LR/
+5f4294d20002310000000466,Loki Research,J474-CT,J474,reload,J,38,416.9,360,755.6,395.6,1.49,474,1243,709.1,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/J474-CT/
+5f4294d20002310000000467,AeroTech,G72DM-14A,G72,SU,G,29,156.4,62.5,131.6,69.1,1.3,80.78,105.6,105,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/G72DM-14A/
+5f4294d20002310000000468,AeroTech,H169WS-13,H169,SU,H,29,220.7,112,202.2,90.2,1.38,168.8,231.4,232.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H169WS-13/
+5f4294d20002310000000469,AeroTech,K455NW-17,K455,SU,K,54,674.9,1456,2286,830,5.09,455.4,1308,2328,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K455NW-17/
+5f4294d2000231000000046a,AeroTech,L1256WS,L1256,reload,L,75,560.8,1964,3756,1792,3.01,1257,1509,3785,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L1256WS/
+5f4294d2000231000000046b,AeroTech,M2050X-P,M2050,reload,M,75,699.7,2268,4559,2291,2.7,2048,2544,5493,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M2050X-P/
+5f4294d2000231000000046c,AeroTech,O5500X-PS,O5500,SU,O,98,1507,9779,16780,7001,4.03,5515,7552,21380,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/O5500X-PS/
+5f4294d2000231000000046d,Animal Motor Works,K475,K475,reload,K,54,403,728.6,1493,764.4,2.94,474.1,588.3,1394,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AMW/K475/
+5f4294d2000231000000046e,AeroTech,G75M,G75,SU,G,29,157,67,133,66,1.31,87.54,110.7,115.2,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/G75M/
+5f4294d2000231000000046f,AeroTech,I175WS,I175,SU,I,38,214,168,348,180,1.89,176.4,260.4,333,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I175WS/
+5f5e57811e865c0004c955d8,AeroTech,F52C,F52,SU,F,29,111.4,30,81.4,51.4,1.26,52.65,64.33,66.2,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/F52C/
+5f5e58171e865c0004c955f8,AeroTech,H13ST,H13,SU,H,29,213.4,116.4,203.4,87.0,15.22,13.89,43.51,211.2,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H13ST/
+5f76951c9503a10004898852,Raketenmodellbau Klima,A6,A6,SU,A,18,70,3.5,14.5,11.0,0.6,6,10.5,2.5,Uncertified,regular,http://www.thrustcurve.org/motors/Klima/A6/
+5f7696fb9503a10004898857,Raketenmodellbau Klima,C2,C2,SU,C,18,70,11.3,22.4,11.1,5,2,5,9.8,Uncertified,regular,http://www.thrustcurve.org/motors/Klima/C2/
+5f76974c9503a10004898858,Raketenmodellbau Klima,C6,C6,SU,C,18,70,9.6,20.5,10.9,1.6,6,15,10,Uncertified,regular,http://www.thrustcurve.org/motors/Klima/C6/
+5f7697979503a10004898859,Raketenmodellbau Klima,D9,D9,SU,D,18,70,16.1,27.1,11.0,2.1,9,25,20,Uncertified,regular,http://www.thrustcurve.org/motors/Klima/D9/
+5f7d2b90606b5d00041d9ab1,AeroTech,K76WN-P,K76,SU,K,54,368,840,1278,438,20.22,66.76,299.7,1350,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K76WN-P/
+5f7d2f71606b5d00041d9aba,Quest Aerospace,C18W,C18,SU,C,18,81,5.6,20.9,15.3,0.52,19.1,23.6,9.83,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Quest/C18W/
+5f7d30aa606b5d00041d9abc,Quest Aerospace,D20W,D20,SU,D,18,81,8.7,24.1,15.4,0.76,18.25,24.34,13.83,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Quest/D20W/
+5f7d3c0f606b5d00041d9f9b,AeroTech,G42,G42,SU,G,24,144,48.8,95,46.2,2.56,42,58.63,89.16,National Association of Rocketry,OOP,http://www.thrustcurve.org/motors/AeroTech/G42/
+5f8b05a5d5fa3b000447e825,Raketenmodellbau Klima,B4,B4,SU,B,18,70,5.4,16.3,10.9,1.2,4,8,5,Uncertified,regular,http://www.thrustcurve.org/motors/Klima/B4/
+5f8b0753d5fa3b000447e835,Raketenmodellbau Klima,D3,D3,SU,D,18,70,17,27.9,10.9,5.5,3,9.01,17.4,Uncertified,regular,http://www.thrustcurve.org/motors/Klima/D3/
+60159ce4b94d0e00040a8402,AeroTech,D22W,D22,SU,D,24,86.7,12,37.5,25.5,0.89,21.66,27.58,19.33,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/D22W/
+60159d7db94d0e00040a8404,AeroTech,E26W,E26,SU,E,24,87.7,18.3,44,25.7,1.18,23.5,27.89,27.85,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/E26W/
+60ac748b8dc4640004c24d85,AeroTech,L1940X,L1940,reload,L,75,560,1825,3856,2031,2.23,1939,2319,4329,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L1940X/
+60ac76068dc4640004c24d93,Quest Aerospace,B6W,B6,SU,B,18,79.2,2.8,19.3,16.5,1.17,4.22,9.13,4.87,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Quest/B6W/
+616e6152763045000425980a,AeroTech,I40N-P,I40,SU,I,38,203,197,359.9,162.9,9.95,37.73,101.7,374.9,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/I40N-P/
+616e62f1763045000425980d,AeroTech,J615ST-20A,J615,reload,J,54,240.4,370.5,801.7,431.2,1.2,615.1,933.9,745.5,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J615ST-20A/
+616e64637630450004259814,AeroTech,N1975W-PS,N1975,SU,N,98,1110,7676,12210,4534,7.04,1971,2903,13890,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/N1975W-PS/
+61ec46faa1cd0a000491cf48,Estes Industries,L2350,L2350,SU,L,152,210,1680,5550,3870,1.82,2129,2585,3886,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/Estes/L2350/
+627bbef01b11ab0004a4bb20,AeroTech,K750ST,K750,reload,K,75,267,595,1948,1353,1.74,746.6,835.7,1299,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K750ST/
+629ee7b1e0d0450004036826,Quest Aerospace,E35W,E35,SU,E,24,113,25.4,55,29.6,1.08,33.81,43.96,39.38,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Quest/E35W/
+629ee8bae0d045000403682e,Quest Aerospace,F41W,F41,SU,F,24,113,27.1,56.9,29.8,1.12,42.19,54.16,47.65,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Quest/F41W/
+62f9c49d6ae9e200040442ab,AeroTech,K1800ST-P,K1800,reload,K,75,402,1113,2772,1659,1.37,1777,2082,2444,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K1800ST-P/
+63628c12a244550004a0cf01,AeroTech,E24C,E24,SU,E,29,110,18.4,70.7,52.3,1.64,22.35,33,36.32,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/E24C/
+63628d72a244550004a0cf0a,AeroTech,F67C,F67,SU,F,29,112,36.8,85.7,48.9,1.41,55.22,72.79,77.46,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/F67C/
+63bb643e1d26f30004b4b077,AeroTech,K62N,K62,SU,K,54,274,831,1277,446,23.1,62.54,258.7,1439,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/K62N/
+63bb65281d26f30004b4b07b,AeroTech,J1265T,J1265,SU,J,54,397,507,1095,588,0.85,1261,1745,1073,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J1265T/
+63bb66061d26f30004b4b07e,AeroTech,M2225WS,M2225,reload,M,75,692,2331,4695,2364,2.32,2239,2418,5205,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/M2225WS/
+645072a02cdedd00028df82d,AeroTech,N4000W-PS,N4000,reload,N,98,1433,9800,16380,6580,4.65,3906,5398,18180,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/N4000W-PS/
+6457b5ce8cd35f00024615fc,AeroTech,H14ST,H14,SU,H,29,240,134,230,96,18.26,13.21,42.13,240.1,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/H14ST/
+654b01231b5ae70002c2beae,AeroTech,F23FJ,F23,SU,F,29,83,30,83,53,2.21,18.58,29.8,41.2,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/F23FJ/
+656e92d97f1a4b00027f1588,AeroTech,O6000W,O6000,SU,O,152,1120,22000,31520,9520,6.77,5853,9564,39620,National Association of Rocketry,regular,http://www.thrustcurve.org/motors/AeroTech/O6000W/
+66225b8cb1ba54000208d749,Loki Research,N5500LW,N5500,reload,N,98,1383,9182,14860,5678,3.58,5344,6678,19140,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/N5500LW/
+66225c88b1ba54000208d7b9,Loki Research,J670LB,J670,reload,J,54,330,578,1204,626,1.89,669.9,824.1,1270,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/J670LB/
+66225d52b1ba54000208d807,Loki Research,I426LB,I426,reload,I,38,306.8,234,553.1,319.1,1.19,425.7,718.3,505,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Loki/I426LB/
+6623cea6f873440002ac69a1,AeroTech,L2775ST-PS,L2775,reload,L,75,558.2,1418,3479,2061,1.14,2774,3096,3150,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/L2775ST-PS/
+6623cf91f873440002ac6a28,AeroTech,N2700W-PS,N2700,reload,N,75,1233,5275,9058,3783,3.8,2693,5554,10640,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/N2700W-PS/
+6623d0bcf873440002ac79dc,Quest Aerospace,B14T,B14,SU,B,18,79,2.3,16.1,13.8,0.38,13,17.65,4.97,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/Quest/B14T/
+66a0d3eaa8c15d000226a805,Piotr Tendera Rocket Motors,D20,D20,SU,D,24,70,14.8,45.5,30.7,1,20,,20,Uncertified,regular,http://www.thrustcurve.org/motors/TSP/D20/
+66a0d44ba8c15d000226a854,Piotr Tendera Rocket Motors,E20,E20,SU,E,24,95,27.6,64,36.4,2,20,,36,Uncertified,regular,http://www.thrustcurve.org/motors/TSP/E20/
+66a0d4a4a8c15d000226a881,Piotr Tendera Rocket Motors,F35,F35,SU,F,29,95,42.3,91.5,49.2,2,35,,65,Uncertified,regular,http://www.thrustcurve.org/motors/TSP/F35/
+66a28863d1517d00027bf38d,Piotr Tendera Rocket Motors,E12,E12,SU,E,24,95,27.6,64,36.4,3.3,12,,39,Uncertified,regular,http://www.thrustcurve.org/motors/TSP/E12/
+66a288cdd1517d00027bf3fc,Piotr Tendera Rocket Motors,D12,D12,SU,D,24,70,14.8,45.5,30.7,1.4,12,,19,Uncertified,regular,http://www.thrustcurve.org/motors/TSP/D12/
+6919efdd2d19df0002c39e51,AeroTech,F115SN-12A,F115,SU,F,29,123,38.5,92.5,54.0,0.69,114.2,146.7,79.15,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/F115SN-12A/
+6919f1512d19df0002c39fbb,AeroTech,G73C,G73,SU,G,29,153,62,127,65,1.85,69.32,89.9,128.6,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/G73C/
+6919f2962d19df0002c3a09f,AeroTech,J550ST-14,J550,reload,J,54,231,371,828,457,1.31,557,649,732,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/J550ST-14/
+6919f5c92d19df0002c3a2c9,AeroTech,N3120X-PS,N3120,SU,N,75,1156,4546,8200,3654,3.31,3121,4084,10330,"Tripoli Rocketry Association, Inc.",regular,http://www.thrustcurve.org/motors/AeroTech/N3120X-PS/
